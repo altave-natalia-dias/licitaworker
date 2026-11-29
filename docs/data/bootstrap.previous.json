@@ -1,20 +1,203 @@
 {
-  "gerado_em": "2026-11-27T19:18:26+00:00",
-  "total": 428,
+  "gerado_em": "2026-11-28T17:54:17+00:00",
+  "total": 407,
   "por_categoria": {
-    "ar_condicionado": 150,
-    "pintura": 120,
-    "calhas": 23,
-    "cftv": 190
+    "ar_condicionado": 127,
+    "pintura": 123,
+    "calhas": 24,
+    "cftv": 192
   },
   "por_regiao": {
-    "vale_do_paraiba": 40,
+    "vale_do_paraiba": 38,
     "abc_paulista": 7,
-    "outras_sp": 381
+    "outras_sp": 362
   },
-  "prioritarias": 53,
-  "confianca_alta": 135,
+  "prioritarias": 54,
+  "confianca_alta": 127,
   "items": [
+    {
+      "id": "03774819000102-1-000266_2026",
+      "numero_controle_pncp": "03774819000102-1-000266/2026",
+      "categoria": "pintura",
+      "categoria_label": "Pintura",
+      "prioridade": false,
+      "confianca": "alta",
+      "titulo": "Edital nº 810/2026/2026",
+      "descricao": "Aquisição de ferramentas pneumáticas de acabamento, desbaste e aplicação (20 lixadeiras orbitais, 08 lapidadoras pneumáticas lineares, 03 lapidadoras pneumáticas laterais, 02 tanques de pressão para pintura e 08 pistolas para aplicação de selante) para as  áreas de Madeira e Mobiliário, Mecânica e Metalurgia e Automotivo das unidades do SENAI-SP",
+      "orgao": "SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL",
+      "org_tipo": null,
+      "orgao_destaque": null,
+      "esfera": "Não se aplica",
+      "poder": "Não se aplica",
+      "municipio": "São Paulo",
+      "uf": "SP",
+      "regiao": "outras_sp",
+      "modalidade": "Pregão - Eletrônico",
+      "tipo_documento": "Edital",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-27T18:32:59.106690166",
+      "data_fim_vigencia": "2026-12-07T09:30",
+      "link": "https://pncp.gov.br/compras/03774819000102/2026/266",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
+      "categorias": [
+        "pintura"
+      ]
+    },
+    {
+      "id": "48806335000128-1-000008_2026",
+      "numero_controle_pncp": "48806335000128-1-000008/2026",
+      "categoria": "pintura",
+      "categoria_label": "Pintura",
+      "prioridade": false,
+      "confianca": "alta",
+      "titulo": "Edital nº 001/2026",
+      "descricao": "Contratação de empresa especializada para execução de serviços de reforma e adequação do prédio da Câmara Municipal de Teodoro Sampaio-SP, compreendendo a substituição da cobertura, instalação de calhas e rufos, execução de forro, tratamento de infiltrações e reforma dos sanitários, incluindo adequações de acessibilidade, conforme projetos, memorial descritivo, planilha orçamentária e demais documentos técnicos que integrarão o processo",
+      "orgao": "CAMARA MUNICIPAL DE TEODORO SAMPAIO",
+      "org_tipo": "prefeitura",
+      "orgao_destaque": "Câmara Municipal",
+      "esfera": "Municipal",
+      "poder": "Legislativo",
+      "municipio": "Teodoro Sampaio",
+      "uf": "SP",
+      "regiao": "outras_sp",
+      "modalidade": "Concorrência - Eletrônica",
+      "tipo_documento": "Edital",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-27T16:51:03.787826837",
+      "data_fim_vigencia": "2026-12-14T08:04",
+      "link": "https://pncp.gov.br/compras/48806335000128/2026/8",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
+      "categorias": [
+        "calhas",
+        "cftv",
+        "pintura"
+      ]
+    },
+    {
+      "id": "46680518000114-1-000194_2026",
+      "numero_controle_pncp": "46680518000114-1-000194/2026",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
+      "prioridade": false,
+      "confianca": "baixa",
+      "titulo": "Edital nº 50/2026",
+      "descricao": "AQUISIÇÃO DE MOBILIÁRIO, ELETRODOMÉSTICOS E EQUIPAMENTOS DE INFORMÁTICA, CONFORME TERMO DE REFERÊNCIA",
+      "orgao": "MUNICIPIO DE APARECIDA",
+      "org_tipo": "prefeitura",
+      "orgao_destaque": "Prefeitura",
+      "esfera": "Municipal",
+      "poder": "Não se aplica",
+      "municipio": "Aparecida",
+      "uf": "SP",
+      "regiao": "vale_do_paraiba",
+      "modalidade": "Pregão - Eletrônico",
+      "tipo_documento": "Edital",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-27T16:49:31.819587082",
+      "data_fim_vigencia": "2026-12-10T08:59",
+      "link": "https://pncp.gov.br/compras/46680518000114/2026/194",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
+      "categorias": [
+        "ar_condicionado",
+        "cftv"
+      ]
+    },
+    {
+      "id": "46523262000131-1-000272_2026",
+      "numero_controle_pncp": "46523262000131-1-000272/2026",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
+      "prioridade": true,
+      "confianca": "alta",
+      "titulo": "Aviso de Contratação Direta nº 106/2026",
+      "descricao": "Aquisição de aparelho de ar condicionado com instalação.",
+      "orgao": "MUNICIPIO DE GUARAREMA",
+      "org_tipo": "prefeitura",
+      "orgao_destaque": "Prefeitura",
+      "esfera": "Municipal",
+      "poder": "Não se aplica",
+      "municipio": "Guararema",
+      "uf": "SP",
+      "regiao": "outras_sp",
+      "modalidade": "Dispensa",
+      "tipo_documento": "Aviso de Contratação Direta",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-27T16:37:25.266138239",
+      "data_fim_vigencia": "2026-12-03T08:00",
+      "link": "https://pncp.gov.br/compras/46523262000131/2026/272",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
+      "categorias": [
+        "ar_condicionado"
+      ]
+    },
+    {
+      "id": "46341038000129-1-000798_2026",
+      "numero_controle_pncp": "46341038000129-1-000798/2026",
+      "categoria": "cftv",
+      "categoria_label": "Câmeras / CFTV",
+      "prioridade": false,
+      "confianca": "alta",
+      "titulo": "Edital nº 361/2026",
+      "descricao": "Fornecimento parcelado de câmeras de vídeo monitoramento e demais acessórios incluindo licenças de software e prestação de serviços técnicos de instalação e ativação, garantia e suporte técnico com a finalidade de implantação da 2ª fase do sistema de vídeo monitoramento municipal.",
+      "orgao": "MUNICIPIO DE PIRACICABA",
+      "org_tipo": "prefeitura",
+      "orgao_destaque": "Prefeitura",
+      "esfera": "Municipal",
+      "poder": "Não se aplica",
+      "municipio": "Piracicaba",
+      "uf": "SP",
+      "regiao": "outras_sp",
+      "modalidade": "Pregão - Eletrônico",
+      "tipo_documento": "Edital",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-27T16:33:10.781758268",
+      "data_fim_vigencia": "2026-12-18T08:00",
+      "link": "https://pncp.gov.br/compras/46341038000129/2026/798",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
+      "categorias": [
+        "cftv"
+      ]
+    },
+    {
+      "id": "05611299000134-1-000056_2026",
+      "numero_controle_pncp": "05611299000134-1-000056/2026",
+      "categoria": "pintura",
+      "categoria_label": "Pintura",
+      "prioridade": true,
+      "confianca": "alta",
+      "titulo": "Aviso de Contratação Direta nº 58/2026",
+      "descricao": "Aquisição de materiais de pintura para atendimento das demandas de manutenção, conservação e revitalização de próprios municipais, equipamentos públicos, áreas de convivência, mobiliário urbano e demais serviços executados pela Subprefeitura.",
+      "orgao": "SUBPREFEITURA  MOOCA",
+      "org_tipo": "prefeitura",
+      "orgao_destaque": "Prefeitura",
+      "esfera": "Municipal",
+      "poder": "Executivo",
+      "municipio": "São Paulo",
+      "uf": "SP",
+      "regiao": "outras_sp",
+      "modalidade": "Dispensa",
+      "tipo_documento": "Aviso de Contratação Direta",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-27T16:16:22.609543",
+      "data_fim_vigencia": "2026-12-04T08:00",
+      "link": "https://pncp.gov.br/compras/05611299000134/2026/56",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
+      "categorias": [
+        "pintura"
+      ]
+    },
     {
       "id": "06097889000153-1-000026_2026",
       "numero_controle_pncp": "06097889000153-1-000026/2026",
@@ -40,7 +223,7 @@
       "data_fim_vigencia": "2026-12-07T08:00",
       "link": "https://pncp.gov.br/compras/06097889000153/2026/26",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -70,7 +253,7 @@
       "data_fim_vigencia": "2026-12-23T08:30",
       "link": "https://pncp.gov.br/compras/48468284000171/2026/148",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -100,7 +283,7 @@
       "data_fim_vigencia": "2026-12-11T09:00",
       "link": "https://pncp.gov.br/compras/46444063000138/2026/361",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -130,7 +313,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/46384111000140/2026/1352",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -160,7 +343,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/50176288000128/2026/56",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -190,7 +373,7 @@
       "data_fim_vigencia": "2026-12-14T09:00",
       "link": "https://pncp.gov.br/compras/46446696000185/2026/421",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:26+00:00",
+      "atualizado_em": "2026-11-28T17:54:17+00:00",
       "categorias": [
         "cftv"
       ]
@@ -220,7 +403,7 @@
       "data_fim_vigencia": "2026-12-14T09:30",
       "link": "https://pncp.gov.br/compras/64614449000122/2026/4052",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -250,7 +433,7 @@
       "data_fim_vigencia": "2026-12-10T09:00",
       "link": "https://pncp.gov.br/compras/46377800000127/2026/5153",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -280,7 +463,7 @@
       "data_fim_vigencia": "2026-12-16T08:59",
       "link": "https://pncp.gov.br/compras/53415717000160/2026/93",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -310,7 +493,7 @@
       "data_fim_vigencia": "2026-12-02T15:00",
       "link": "https://pncp.gov.br/compras/01712382000149/2026/23",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -340,7 +523,7 @@
       "data_fim_vigencia": "2026-12-02T15:00",
       "link": "https://pncp.gov.br/compras/01712382000149/2026/22",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -371,7 +554,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/00509968000148/2026/4197",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -401,7 +584,7 @@
       "data_fim_vigencia": "2026-12-15T08:30",
       "link": "https://pncp.gov.br/compras/46634192000199/2026/133",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -431,7 +614,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/46189718000179/2026/438",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -461,7 +644,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/46223699000150/2026/4505",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -491,7 +674,7 @@
       "data_fim_vigencia": "2026-12-11T08:30",
       "link": "https://pncp.gov.br/compras/46634101000115/2026/543",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -521,7 +704,7 @@
       "data_fim_vigencia": "2027-01-11T09:00",
       "link": "https://pncp.gov.br/compras/46377800000127/2026/5152",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -551,7 +734,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/02030715000112/2026/225",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -582,7 +765,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/44405967000129/2026/98",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -612,7 +795,7 @@
       "data_fim_vigencia": "2026-12-14T09:00",
       "link": "https://pncp.gov.br/compras/46392114000125/2026/1174",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -642,7 +825,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/45686227000170/2026/68",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -672,7 +855,7 @@
       "data_fim_vigencia": "2026-12-10T08:00",
       "link": "https://pncp.gov.br/compras/96291141000180/2026/8361",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -703,7 +886,7 @@
       "data_fim_vigencia": "2027-01-11T09:00",
       "link": "https://pncp.gov.br/compras/60509015000101/2026/228",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -733,7 +916,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/46223699000150/2026/4502",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -763,7 +946,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/46854998000192/2026/775",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -793,7 +976,7 @@
       "data_fim_vigencia": "2026-12-10T08:00",
       "link": "https://pncp.gov.br/compras/60344157000166/2026/682",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -823,7 +1006,7 @@
       "data_fim_vigencia": "2026-12-04T14:00",
       "link": "https://pncp.gov.br/compras/46634267000131/2026/27",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -853,7 +1036,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/00118735000114/2026/44",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -883,7 +1066,7 @@
       "data_fim_vigencia": "2026-12-10T16:59",
       "link": "https://pncp.gov.br/compras/45321791000190/2026/65",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -913,7 +1096,7 @@
       "data_fim_vigencia": "2026-12-11T09:00",
       "link": "https://pncp.gov.br/compras/46223699000150/2026/4501",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -943,7 +1126,7 @@
       "data_fim_vigencia": "2026-12-07T08:00",
       "link": "https://pncp.gov.br/compras/10882594000165/2026/769",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -973,7 +1156,7 @@
       "data_fim_vigencia": "2026-11-30T07:30",
       "link": "https://pncp.gov.br/compras/44229805000187/2026/78",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1003,7 +1186,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/00136452000103/2026/2",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1033,7 +1216,7 @@
       "data_fim_vigencia": "2026-12-10T08:00",
       "link": "https://pncp.gov.br/compras/46634168000150/2026/286",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1063,7 +1246,7 @@
       "data_fim_vigencia": "2026-12-02T09:00",
       "link": "https://pncp.gov.br/compras/60123874000168/2026/56",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1093,7 +1276,7 @@
       "data_fim_vigencia": "2026-12-16T12:55",
       "link": "https://pncp.gov.br/compras/45755238000165/2026/111",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -1123,7 +1306,7 @@
       "data_fim_vigencia": "2026-12-11T10:00",
       "link": "https://pncp.gov.br/compras/10882594000165/2026/768",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1153,7 +1336,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/00394429000100/2026/3192",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1183,7 +1366,7 @@
       "data_fim_vigencia": "2026-12-14T09:00",
       "link": "https://pncp.gov.br/compras/46377800000127/2026/5143",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1213,7 +1396,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/60747318000162/2026/1650",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1243,7 +1426,7 @@
       "data_fim_vigencia": "2026-12-10T08:29",
       "link": "https://pncp.gov.br/compras/45176005000108/2026/668",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1273,7 +1456,7 @@
       "data_fim_vigencia": "2026-12-02T07:30",
       "link": "https://pncp.gov.br/compras/07104377000130/2026/87",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1303,7 +1486,7 @@
       "data_fim_vigencia": "2026-12-10T08:00",
       "link": "https://pncp.gov.br/compras/45351749000111/2026/119",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -1334,7 +1517,7 @@
       "data_fim_vigencia": "2026-12-09T08:30",
       "link": "https://pncp.gov.br/compras/46137477000114/2026/89",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1364,7 +1547,7 @@
       "data_fim_vigencia": "2026-12-14T09:00",
       "link": "https://pncp.gov.br/compras/48031918000124/2026/3599",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1394,7 +1577,7 @@
       "data_fim_vigencia": "2026-12-09T18:00",
       "link": "https://pncp.gov.br/compras/46680500000112/2026/438",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1424,7 +1607,7 @@
       "data_fim_vigencia": "2026-12-17T08:00",
       "link": "https://pncp.gov.br/compras/46181376000140/2026/151",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1454,7 +1637,7 @@
       "data_fim_vigencia": "2026-12-09T08:30",
       "link": "https://pncp.gov.br/compras/46523023000181/2026/201",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "calhas",
@@ -1486,7 +1669,7 @@
       "data_fim_vigencia": "2026-12-14T10:00",
       "link": "https://pncp.gov.br/compras/46523171000104/2026/414",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -1517,7 +1700,7 @@
       "data_fim_vigencia": "2026-12-02T07:59",
       "link": "https://pncp.gov.br/compras/45780103000150/2026/1364",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1547,7 +1730,7 @@
       "data_fim_vigencia": "2026-12-15T13:14",
       "link": "https://pncp.gov.br/compras/43307008000108/2026/50",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1577,7 +1760,7 @@
       "data_fim_vigencia": "2026-12-10T08:59",
       "link": "https://pncp.gov.br/compras/06289000000130/2026/90",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1607,7 +1790,7 @@
       "data_fim_vigencia": "2026-12-10T08:50",
       "link": "https://pncp.gov.br/compras/57740490000180/2026/196",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1637,7 +1820,7 @@
       "data_fim_vigencia": "2026-12-14T08:59",
       "link": "https://pncp.gov.br/compras/45787660000100/2026/358",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1667,7 +1850,7 @@
       "data_fim_vigencia": "2026-12-09T09:30",
       "link": "https://pncp.gov.br/compras/57055394000100/2026/32",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1697,7 +1880,7 @@
       "data_fim_vigencia": "2026-12-14T08:59",
       "link": "https://pncp.gov.br/compras/45787660000100/2026/357",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1727,7 +1910,7 @@
       "data_fim_vigencia": "2026-12-09T07:59",
       "link": "https://pncp.gov.br/compras/45226214000119/2026/523",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1757,7 +1940,7 @@
       "data_fim_vigencia": "2026-12-03T08:59",
       "link": "https://pncp.gov.br/compras/43307008000108/2026/48",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1787,7 +1970,7 @@
       "data_fim_vigencia": "2026-12-10T08:50",
       "link": "https://pncp.gov.br/compras/57740490000180/2026/195",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1817,7 +2000,7 @@
       "data_fim_vigencia": "2026-12-16T08:00",
       "link": "https://pncp.gov.br/compras/01576782000174/2026/227",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -1847,7 +2030,7 @@
       "data_fim_vigencia": "2026-12-03T09:00",
       "link": "https://pncp.gov.br/compras/46612032000149/2026/338",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1877,7 +2060,7 @@
       "data_fim_vigencia": "2026-12-14T13:29",
       "link": "https://pncp.gov.br/compras/43307008000108/2026/46",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -1907,7 +2090,7 @@
       "data_fim_vigencia": "2026-12-10T09:00",
       "link": "https://pncp.gov.br/compras/51816247000111/2026/822",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1937,7 +2120,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/46181376000140/2026/149",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1967,7 +2150,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/46181376000140/2026/148",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -1997,7 +2180,7 @@
       "data_fim_vigencia": "2026-12-18T09:20",
       "link": "https://pncp.gov.br/compras/46634457000159/2026/223",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2027,7 +2210,7 @@
       "data_fim_vigencia": "2026-12-10T09:00",
       "link": "https://pncp.gov.br/compras/08996378000107/2026/147",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2057,7 +2240,7 @@
       "data_fim_vigencia": "2026-12-11T08:00",
       "link": "https://pncp.gov.br/compras/59058131000172/2026/169",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2087,7 +2270,7 @@
       "data_fim_vigencia": "2026-12-11T08:30:44",
       "link": "https://pncp.gov.br/compras/45318581000142/2026/110",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2117,7 +2300,7 @@
       "data_fim_vigencia": "2026-12-10T08:00",
       "link": "https://pncp.gov.br/compras/46374500000194/2026/9889",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -2147,7 +2330,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/46523270000188/2026/599",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2177,7 +2360,7 @@
       "data_fim_vigencia": "2026-12-10T08:59",
       "link": "https://pncp.gov.br/compras/96291141000180/2026/8330",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -2207,7 +2390,7 @@
       "data_fim_vigencia": "2026-12-14T09:00",
       "link": "https://pncp.gov.br/compras/96291141000180/2026/8329",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:14+00:00",
+      "atualizado_em": "2026-11-28T17:53:33+00:00",
       "categorias": [
         "calhas"
       ]
@@ -2237,7 +2420,7 @@
       "data_fim_vigencia": "2026-12-10T08:00",
       "link": "https://pncp.gov.br/compras/19843891000176/2026/59",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2267,7 +2450,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/56900848000121/2026/245",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2297,7 +2480,7 @@
       "data_fim_vigencia": "2026-12-08T08:00",
       "link": "https://pncp.gov.br/compras/46199253000137/2026/47",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2327,7 +2510,7 @@
       "data_fim_vigencia": "2026-12-01T08:00",
       "link": "https://pncp.gov.br/compras/96291141000180/2026/8320",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -2357,7 +2540,7 @@
       "data_fim_vigencia": "2026-12-03T08:30",
       "link": "https://pncp.gov.br/compras/46179966000139/2026/42",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "calhas"
@@ -2388,7 +2571,7 @@
       "data_fim_vigencia": "2026-12-14T08:59",
       "link": "https://pncp.gov.br/compras/45324290000167/2026/111",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -2419,7 +2602,7 @@
       "data_fim_vigencia": "2026-12-01T08:00",
       "link": "https://pncp.gov.br/compras/50513589000108/2026/38",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2449,7 +2632,7 @@
       "data_fim_vigencia": "2026-12-14T10:00",
       "link": "https://pncp.gov.br/compras/45276128000110/2026/4122",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2479,7 +2662,7 @@
       "data_fim_vigencia": "2026-12-01T08:00",
       "link": "https://pncp.gov.br/compras/00394502000144/2026/17603",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2509,7 +2692,7 @@
       "data_fim_vigencia": "2026-12-11T08:00",
       "link": "https://pncp.gov.br/compras/47563739000175/2026/377",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2539,7 +2722,7 @@
       "data_fim_vigencia": "2026-12-01T08:00",
       "link": "https://pncp.gov.br/compras/00394452000103/2026/25263",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2569,7 +2752,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/46223699000150/2026/4493",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -2599,7 +2782,7 @@
       "data_fim_vigencia": "2026-12-09T08:20",
       "link": "https://pncp.gov.br/compras/46634531000137/2026/401",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2629,7 +2812,7 @@
       "data_fim_vigencia": "2026-12-14T09:00",
       "link": "https://pncp.gov.br/compras/45318466000178/2026/302",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2659,7 +2842,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/00394452000103/2026/25256",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2689,7 +2872,7 @@
       "data_fim_vigencia": "2026-12-09T08:59",
       "link": "https://pncp.gov.br/compras/96291141000180/2026/8313",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2719,7 +2902,7 @@
       "data_fim_vigencia": "2026-12-07T08:00",
       "link": "https://pncp.gov.br/compras/08996378000107/2026/144",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2749,7 +2932,7 @@
       "data_fim_vigencia": "2026-12-11T09:00",
       "link": "https://pncp.gov.br/compras/44477909000100/2026/1041",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2779,7 +2962,7 @@
       "data_fim_vigencia": "2026-12-10T08:59",
       "link": "https://pncp.gov.br/compras/02655907000114/2026/21",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2809,7 +2992,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/60747318000162/2026/1641",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2839,7 +3022,7 @@
       "data_fim_vigencia": "2026-12-10T08:59",
       "link": "https://pncp.gov.br/compras/45352267000186/2026/122",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2869,7 +3052,7 @@
       "data_fim_vigencia": "2026-12-10T09:00",
       "link": "https://pncp.gov.br/compras/46585956000101/2026/54",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2899,7 +3082,7 @@
       "data_fim_vigencia": "2026-12-14T08:00",
       "link": "https://pncp.gov.br/compras/46373445000118/2026/328",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -2929,7 +3112,7 @@
       "data_fim_vigencia": "2026-12-11T08:00",
       "link": "https://pncp.gov.br/compras/46596235000199/2026/118",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -2959,7 +3142,7 @@
       "data_fim_vigencia": "2026-12-14T09:00",
       "link": "https://pncp.gov.br/compras/59015438000196/2026/171",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -2990,7 +3173,7 @@
       "data_fim_vigencia": "2026-12-14T09:00",
       "link": "https://pncp.gov.br/compras/46578514000120/2026/355",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3020,7 +3203,7 @@
       "data_fim_vigencia": "2026-11-30T15:30",
       "link": "https://pncp.gov.br/compras/00600371000104/2026/80",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3050,7 +3233,7 @@
       "data_fim_vigencia": "2026-12-08T08:59",
       "link": "https://pncp.gov.br/compras/46634606000180/2026/483",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "pintura"
@@ -3081,7 +3264,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/58993577000121/2026/146",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3111,7 +3294,7 @@
       "data_fim_vigencia": "2026-12-01T08:30",
       "link": "https://pncp.gov.br/compras/00394429000100/2026/3166",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3141,7 +3324,7 @@
       "data_fim_vigencia": "2026-12-11T09:00",
       "link": "https://pncp.gov.br/compras/44477909000100/2026/1034",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3171,7 +3354,7 @@
       "data_fim_vigencia": "2026-12-01T23:59",
       "link": "https://pncp.gov.br/compras/13750681000157/2026/79",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3201,7 +3384,7 @@
       "data_fim_vigencia": "2026-12-14T10:00",
       "link": "https://pncp.gov.br/compras/47492806000108/2026/120",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -3231,7 +3414,7 @@
       "data_fim_vigencia": "2026-12-11T08:00",
       "link": "https://pncp.gov.br/compras/47563739000175/2026/374",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3261,7 +3444,7 @@
       "data_fim_vigencia": "2026-12-09T09:30",
       "link": "https://pncp.gov.br/compras/45176153000122/2026/230",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3291,7 +3474,7 @@
       "data_fim_vigencia": "2026-12-09T09:05",
       "link": "https://pncp.gov.br/compras/56089790000188/2026/378",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -3321,7 +3504,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/46422408000152/2026/654",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3351,7 +3534,7 @@
       "data_fim_vigencia": "2026-11-30T08:30",
       "link": "https://pncp.gov.br/compras/46523023000181/2026/198",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3381,7 +3564,7 @@
       "data_fim_vigencia": "2026-12-08T08:00",
       "link": "https://pncp.gov.br/compras/46179941000135/2026/545",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3411,7 +3594,7 @@
       "data_fim_vigencia": "2026-12-08T08:50",
       "link": "https://pncp.gov.br/compras/46694121000181/2026/152",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3441,7 +3624,7 @@
       "data_fim_vigencia": "2027-01-13T09:30",
       "link": "https://pncp.gov.br/compras/45132495000140/2026/892",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3471,7 +3654,7 @@
       "data_fim_vigencia": "2026-12-10T08:00",
       "link": "https://pncp.gov.br/compras/46599809000182/2026/415",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3501,7 +3684,7 @@
       "data_fim_vigencia": "2026-12-14T09:00",
       "link": "https://pncp.gov.br/compras/46634622000172/2026/149",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3531,7 +3714,7 @@
       "data_fim_vigencia": "2026-12-08T08:30",
       "link": "https://pncp.gov.br/compras/58993577000121/2026/145",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3561,7 +3744,7 @@
       "data_fim_vigencia": "2026-12-11T10:00",
       "link": "https://pncp.gov.br/compras/01468760000190/2026/117",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -3591,7 +3774,7 @@
       "data_fim_vigencia": "2026-12-01T08:59",
       "link": "https://pncp.gov.br/compras/46189718000179/2026/433",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:26+00:00",
+      "atualizado_em": "2026-11-28T17:54:17+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3621,7 +3804,7 @@
       "data_fim_vigencia": "2026-12-10T08:59",
       "link": "https://pncp.gov.br/compras/46638714000120/2026/430",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -3652,7 +3835,7 @@
       "data_fim_vigencia": "2026-12-11T08:30",
       "link": "https://pncp.gov.br/compras/46668596000101/2026/245",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3682,7 +3865,7 @@
       "data_fim_vigencia": "2026-12-10T09:00",
       "link": "https://pncp.gov.br/compras/46189734000161/2026/60",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -3712,7 +3895,7 @@
       "data_fim_vigencia": "2026-12-14T09:00",
       "link": "https://pncp.gov.br/compras/46578514000120/2026/352",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3742,7 +3925,7 @@
       "data_fim_vigencia": "2026-12-07T10:00",
       "link": "https://pncp.gov.br/compras/00394429000100/2026/3150",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3772,7 +3955,7 @@
       "data_fim_vigencia": "2026-12-10T09:00",
       "link": "https://pncp.gov.br/compras/46374500000194/2026/9818",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3802,7 +3985,7 @@
       "data_fim_vigencia": "2026-11-30T08:00",
       "link": "https://pncp.gov.br/compras/02030715000112/2026/220",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -3833,7 +4016,7 @@
       "data_fim_vigencia": "2026-11-30T09:00",
       "link": "https://pncp.gov.br/compras/48031918000124/2026/3542",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3863,7 +4046,7 @@
       "data_fim_vigencia": "2026-11-30T09:00",
       "link": "https://pncp.gov.br/compras/46634085000160/2026/177",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3893,7 +4076,7 @@
       "data_fim_vigencia": "2026-12-11T10:00",
       "link": "https://pncp.gov.br/compras/60269453000140/2026/90",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -3923,7 +4106,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/46137469000178/2026/66",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3953,7 +4136,7 @@
       "data_fim_vigencia": "2026-12-11T08:00",
       "link": "https://pncp.gov.br/compras/45732013000193/2026/586",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -3983,7 +4166,7 @@
       "data_fim_vigencia": "2026-11-30T09:00",
       "link": "https://pncp.gov.br/compras/96291141000180/2026/8259",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -4013,7 +4196,7 @@
       "data_fim_vigencia": "2026-12-09T23:59",
       "link": "https://pncp.gov.br/compras/44446904000110/2026/98",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4043,7 +4226,7 @@
       "data_fim_vigencia": "2026-12-02T08:30",
       "link": "https://pncp.gov.br/compras/46634044000174/2026/344",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4073,7 +4256,7 @@
       "data_fim_vigencia": "2026-12-09T08:00",
       "link": "https://pncp.gov.br/compras/46200853000178/2026/85",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -4103,7 +4286,7 @@
       "data_fim_vigencia": "2026-12-04T09:29",
       "link": "https://pncp.gov.br/compras/51848497000133/2026/10",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -4133,39 +4316,9 @@
       "data_fim_vigencia": "2026-12-04T08:30",
       "link": "https://pncp.gov.br/compras/45176153000122/2026/221",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
-      ]
-    },
-    {
-      "id": "59043513000122-1-000043_2026",
-      "numero_controle_pncp": "59043513000122-1-000043/2026",
-      "categoria": "cftv",
-      "categoria_label": "Câmeras / CFTV",
-      "prioridade": true,
-      "confianca": "baixa",
-      "titulo": "Aviso de Contratação Direta nº 17/2026",
-      "descricao": "MANUTENÇÃO GERAL DA ESCULTURA METÁLICA RELEITURA O PENSADOR DE RODIN (Nº DEPATRIMÔNIO: 446), INSTALADA NA ÁREA EXTERNA DA ENTRADA PRINCIPAL DA SEDE DA CÂMARAMUNICIPAL DE SANTANA DE PARNAÍBA.",
-      "orgao": "CAMARA MUNICIPAL DE SANTANA DO PARNAIBA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Câmara Municipal",
-      "esfera": "Municipal",
-      "poder": "Legislativo",
-      "municipio": "Santana de Parnaíba",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Dispensa",
-      "tipo_documento": "Aviso de Contratação Direta",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-24T14:29:30.452560021",
-      "data_fim_vigencia": "2026-11-27T23:59",
-      "link": "https://pncp.gov.br/compras/59043513000122/2026/43",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
-      "categorias": [
-        "cftv"
       ]
     },
     {
@@ -4193,7 +4346,7 @@
       "data_fim_vigencia": "2026-12-08T09:30",
       "link": "https://pncp.gov.br/compras/44480283000191/2026/84",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -4223,7 +4376,7 @@
       "data_fim_vigencia": "2026-12-02T09:00",
       "link": "https://pncp.gov.br/compras/58979279000187/2026/8",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -4253,7 +4406,7 @@
       "data_fim_vigencia": "2026-12-10T09:00",
       "link": "https://pncp.gov.br/compras/46319000000150/2026/457",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -4283,7 +4436,7 @@
       "data_fim_vigencia": "2026-12-10T08:30",
       "link": "https://pncp.gov.br/compras/46634051000176/2026/194",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -4313,7 +4466,7 @@
       "data_fim_vigencia": "2026-12-09T09:15",
       "link": "https://pncp.gov.br/compras/46634069000178/2026/259",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4343,7 +4496,7 @@
       "data_fim_vigencia": "2026-12-11T09:00",
       "link": "https://pncp.gov.br/compras/46319000000150/2026/454",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4373,7 +4526,7 @@
       "data_fim_vigencia": "2026-12-16T08:00",
       "link": "https://pncp.gov.br/compras/04755519000130/2026/121",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4403,7 +4556,7 @@
       "data_fim_vigencia": "2026-12-07T08:30",
       "link": "https://pncp.gov.br/compras/46200846000176/2026/11617",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4433,7 +4586,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/03676803000159/2027/3",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4463,7 +4616,7 @@
       "data_fim_vigencia": "2026-12-10T10:00",
       "link": "https://pncp.gov.br/compras/45276128000110/2026/4068",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -4493,7 +4646,7 @@
       "data_fim_vigencia": "2026-12-08T08:00",
       "link": "https://pncp.gov.br/compras/66831959000187/2026/90",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4523,7 +4676,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/63025530000104/2026/4748",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4553,7 +4706,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/46446696000185/2026/410",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -4583,7 +4736,7 @@
       "data_fim_vigencia": "2026-12-07T09:50",
       "link": "https://pncp.gov.br/compras/50793660000145/2026/175",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -4613,7 +4766,7 @@
       "data_fim_vigencia": "2026-12-10T07:59",
       "link": "https://pncp.gov.br/compras/44918712000160/2026/57",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4643,7 +4796,7 @@
       "data_fim_vigencia": "2026-12-07T08:00",
       "link": "https://pncp.gov.br/compras/01576782000174/2026/218",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:14+00:00",
+      "atualizado_em": "2026-11-28T17:53:33+00:00",
       "categorias": [
         "calhas"
       ]
@@ -4673,7 +4826,7 @@
       "data_fim_vigencia": "2026-12-09T08:30",
       "link": "https://pncp.gov.br/compras/46429379000150/2026/252",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -4703,7 +4856,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/54689336000132/2026/108",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -4733,7 +4886,7 @@
       "data_fim_vigencia": "2026-12-09T08:50",
       "link": "https://pncp.gov.br/compras/46694121000181/2026/151",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4763,7 +4916,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/46377800000127/2026/5096",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "calhas",
         "pintura"
@@ -4794,7 +4947,7 @@
       "data_fim_vigencia": "2026-12-02T23:59",
       "link": "https://pncp.gov.br/compras/44556207000112/2026/59",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4824,7 +4977,7 @@
       "data_fim_vigencia": "2026-12-10T08:30",
       "link": "https://pncp.gov.br/compras/46181376000140/2026/145",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -4854,7 +5007,7 @@
       "data_fim_vigencia": "2026-12-03T08:30",
       "link": "https://pncp.gov.br/compras/45176153000122/2026/219",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4884,7 +5037,7 @@
       "data_fim_vigencia": "2026-12-09T08:50",
       "link": "https://pncp.gov.br/compras/46694121000181/2026/148",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4914,7 +5067,7 @@
       "data_fim_vigencia": "2026-12-04T23:59",
       "link": "https://pncp.gov.br/compras/46137428000181/2026/81",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -4944,7 +5097,7 @@
       "data_fim_vigencia": "2026-12-02T17:00",
       "link": "https://pncp.gov.br/compras/50810498000126/2026/31",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -4974,7 +5127,7 @@
       "data_fim_vigencia": "2027-01-12T09:00",
       "link": "https://pncp.gov.br/compras/45332095000189/2026/194",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:26+00:00",
+      "atualizado_em": "2026-11-28T17:54:17+00:00",
       "categorias": [
         "cftv"
       ]
@@ -5004,7 +5157,7 @@
       "data_fim_vigencia": "2026-12-04T08:59",
       "link": "https://pncp.gov.br/compras/45780087000103/2026/133",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5034,7 +5187,7 @@
       "data_fim_vigencia": "2026-12-08T08:30",
       "link": "https://pncp.gov.br/compras/19843891000176/2026/58",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -5064,7 +5217,7 @@
       "data_fim_vigencia": "2026-12-01T14:30",
       "link": "https://pncp.gov.br/compras/64614605000155/2026/118",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -5094,7 +5247,7 @@
       "data_fim_vigencia": "2026-12-08T12:59",
       "link": "https://pncp.gov.br/compras/43307008000108/2026/45",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -5124,7 +5277,7 @@
       "data_fim_vigencia": "2026-12-28T10:00",
       "link": "https://pncp.gov.br/compras/46374500000194/2026/9771",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5154,7 +5307,7 @@
       "data_fim_vigencia": "2026-12-01T08:00",
       "link": "https://pncp.gov.br/compras/96291141000180/2026/8197",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5184,7 +5337,7 @@
       "data_fim_vigencia": "2026-12-07T08:30",
       "link": "https://pncp.gov.br/compras/01611211000123/2026/65",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -5214,7 +5367,7 @@
       "data_fim_vigencia": "2026-12-08T08:30",
       "link": "https://pncp.gov.br/compras/46599825000175/2026/44",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5244,7 +5397,7 @@
       "data_fim_vigencia": "2026-11-30T23:59",
       "link": "https://pncp.gov.br/compras/46137428000181/2026/77",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -5274,7 +5427,7 @@
       "data_fim_vigencia": "2026-12-03T09:59:59",
       "link": "https://pncp.gov.br/compras/68020916000147/2026/279",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -5305,7 +5458,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/45739083000173/2026/1234",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "calhas",
         "pintura"
@@ -5336,7 +5489,7 @@
       "data_fim_vigencia": "2026-12-04T09:59:59",
       "link": "https://pncp.gov.br/compras/68020916000147/2026/278",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -5366,7 +5519,7 @@
       "data_fim_vigencia": "2026-12-04T08:59",
       "link": "https://pncp.gov.br/compras/96291141000180/2026/8192",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -5396,7 +5549,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/45368545000193/2026/110",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -5426,7 +5579,7 @@
       "data_fim_vigencia": "2026-12-07T08:30",
       "link": "https://pncp.gov.br/compras/44733608000109/2026/1044",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5456,7 +5609,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/46377222000129/2026/425",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5486,7 +5639,7 @@
       "data_fim_vigencia": "2026-12-08T17:00",
       "link": "https://pncp.gov.br/compras/57056673000180/2026/5",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5516,7 +5669,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/60747318000162/2026/1615",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5546,7 +5699,7 @@
       "data_fim_vigencia": "2026-12-01T14:30",
       "link": "https://pncp.gov.br/compras/64614605000155/2026/116",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -5576,7 +5729,7 @@
       "data_fim_vigencia": "2027-11-23T00:00",
       "link": "https://pncp.gov.br/compras/46137444000174/2026/952",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -5606,7 +5759,7 @@
       "data_fim_vigencia": "2026-12-11T09:00",
       "link": "https://pncp.gov.br/compras/44518371000135/2026/218",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -5636,7 +5789,7 @@
       "data_fim_vigencia": "2026-12-04T09:00",
       "link": "https://pncp.gov.br/compras/46189718000179/2026/424",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5666,7 +5819,7 @@
       "data_fim_vigencia": "2026-12-04T09:00",
       "link": "https://pncp.gov.br/compras/46446696000185/2026/407",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5696,7 +5849,7 @@
       "data_fim_vigencia": "2026-11-30T08:00",
       "link": "https://pncp.gov.br/compras/48031918000124/2026/3493",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -5726,7 +5879,7 @@
       "data_fim_vigencia": "2026-12-09T08:00",
       "link": "https://pncp.gov.br/compras/45339363000194/2026/392",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5756,7 +5909,7 @@
       "data_fim_vigencia": "2026-12-07T09:00",
       "link": "https://pncp.gov.br/compras/46231890000143/2026/685",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5786,7 +5939,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/54689336000132/2026/106",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -5816,7 +5969,7 @@
       "data_fim_vigencia": "2026-12-23T09:00",
       "link": "https://pncp.gov.br/compras/45724952000196/2026/8",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5846,7 +5999,7 @@
       "data_fim_vigencia": "2026-12-09T09:10",
       "link": "https://pncp.gov.br/compras/44857027000170/2026/75",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5876,7 +6029,7 @@
       "data_fim_vigencia": "2026-12-07T10:00",
       "link": "https://pncp.gov.br/compras/05245375000135/2026/45",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:26+00:00",
+      "atualizado_em": "2026-11-28T17:54:17+00:00",
       "categorias": [
         "cftv"
       ]
@@ -5906,7 +6059,7 @@
       "data_fim_vigencia": "2026-12-04T09:00",
       "link": "https://pncp.gov.br/compras/48031918000124/2026/3486",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5936,37 +6089,7 @@
       "data_fim_vigencia": "2026-12-07T08:59",
       "link": "https://pncp.gov.br/compras/44573087000161/2026/354",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
-      ]
-    },
-    {
-      "id": "58987629000157-1-000703_2026",
-      "numero_controle_pncp": "58987629000157-1-000703/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 23/2026",
-      "descricao": "Aquisição de equipamentos médicos - hospitalares, equipamentos de apoio assistencial, mobiliário e eletrodomésticos , destinados às unidades vinculadas ao Departamento Municipal de Saúde de Alumínio/SP.",
-      "orgao": "MUNICIPIO DE ALUMINIO",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Alumínio",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-19T16:57:17.664922716",
-      "data_fim_vigencia": "2026-12-03T08:00",
-      "link": "https://pncp.gov.br/compras/58987629000157/2026/703",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -5996,7 +6119,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/46377800000127/2026/5067",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -6026,7 +6149,7 @@
       "data_fim_vigencia": "2026-12-07T10:00",
       "link": "https://pncp.gov.br/compras/43060078000104/2026/89",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6056,7 +6179,7 @@
       "data_fim_vigencia": "2026-12-04T08:59",
       "link": "https://pncp.gov.br/compras/46426573000182/2026/16",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6086,7 +6209,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/60123072000158/2026/112",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6116,7 +6239,7 @@
       "data_fim_vigencia": "2026-12-03T08:15",
       "link": "https://pncp.gov.br/compras/46634531000137/2026/389",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6146,7 +6269,7 @@
       "data_fim_vigencia": "2026-12-03T13:15",
       "link": "https://pncp.gov.br/compras/46634531000137/2026/388",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:40+00:00",
+      "atualizado_em": "2026-11-28T17:53:13+00:00",
       "categorias": [
         "pintura"
       ]
@@ -6176,7 +6299,7 @@
       "data_fim_vigencia": "2026-12-07T08:59",
       "link": "https://pncp.gov.br/compras/46634218000107/2026/155",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6206,7 +6329,7 @@
       "data_fim_vigencia": "2026-12-07T08:59",
       "link": "https://pncp.gov.br/compras/46377800000127/2026/5064",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -6236,7 +6359,7 @@
       "data_fim_vigencia": "2026-12-08T08:00",
       "link": "https://pncp.gov.br/compras/45699626000176/2026/601",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6266,7 +6389,7 @@
       "data_fim_vigencia": "2026-12-01T08:00",
       "link": "https://pncp.gov.br/compras/51639391000120/2026/58",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -6297,7 +6420,7 @@
       "data_fim_vigencia": "2026-12-15T08:30",
       "link": "https://pncp.gov.br/compras/45511847000179/2026/937",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv",
@@ -6307,8 +6430,8 @@
     {
       "id": "44229813000123-1-000214_2026",
       "numero_controle_pncp": "44229813000123-1-000214/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
+      "categoria": "cftv",
+      "categoria_label": "Câmeras / CFTV",
       "prioridade": false,
       "confianca": "baixa",
       "titulo": "Edital nº 071/2026",
@@ -6329,40 +6452,9 @@
       "data_fim_vigencia": "2026-12-07T08:30",
       "link": "https://pncp.gov.br/compras/44229813000123/2026/214",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
-        "ar_condicionado",
         "cftv"
-      ]
-    },
-    {
-      "id": "45279643000154-1-000095_2026",
-      "numero_controle_pncp": "45279643000154-1-000095/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 032/2026",
-      "descricao": "Contratação de empresa especializada para a prestação de serviços de locação de veículos\r\nautomotores, sem condutor e sem fornecimento de combustível, com quilometragem livre, seguro total, manutenção preventiva e corretiva, assistência 24 horas e disponibilização de veículo reserva, destinados ao atendimento das demandas do Município de Nazaré Paulista, conforme condições estabelecidas neste instrumento, conforme Termo de Referência- Anexo I.",
-      "orgao": "MUNICIPIO DE NAZARE PAULISTA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Nazaré Paulista",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-19T14:45:55.511262537",
-      "data_fim_vigencia": "2026-12-04T08:45",
-      "link": "https://pncp.gov.br/compras/45279643000154/2026/95",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -6390,7 +6482,7 @@
       "data_fim_vigencia": "2026-12-04T09:20",
       "link": "https://pncp.gov.br/compras/44926723000191/2026/94",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6420,7 +6512,7 @@
       "data_fim_vigencia": "2026-12-03T09:00",
       "link": "https://pncp.gov.br/compras/48031918000124/2026/3475",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -6450,7 +6542,7 @@
       "data_fim_vigencia": "2026-12-03T09:00",
       "link": "https://pncp.gov.br/compras/00394502000144/2026/16990",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6458,8 +6550,8 @@
     {
       "id": "45368545000193-1-000109_2026",
       "numero_controle_pncp": "45368545000193-1-000109/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
+      "categoria": "pintura",
+      "categoria_label": "Pintura",
       "prioridade": false,
       "confianca": "baixa",
       "titulo": "Edital nº 67/2026",
@@ -6480,9 +6572,8 @@
       "data_fim_vigencia": "2026-12-04T09:00",
       "link": "https://pncp.gov.br/compras/45368545000193/2026/109",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
-        "ar_condicionado",
         "cftv",
         "pintura"
       ]
@@ -6512,7 +6603,7 @@
       "data_fim_vigencia": "2026-12-07T08:29",
       "link": "https://pncp.gov.br/compras/45781184000102/2026/570",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6542,99 +6633,9 @@
       "data_fim_vigencia": "2026-12-07T13:00",
       "link": "https://pncp.gov.br/compras/51863884000149/2026/28",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
-      ]
-    },
-    {
-      "id": "71989685000199-1-000041_2026",
-      "numero_controle_pncp": "71989685000199-1-000041/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 23/2026",
-      "descricao": "PROCESSO LICITATÓRIO DO TIPO REGISTRO DE PREÇOS PARA AQUISIÇÃO DE APARELHOS DE AR CONDICIONADO PARA DIVERSAS DIRETORIAS DO MUNICÍPIO DE TABATINGA, CONFORME FLOW DOCS Nº 2162/2026.",
-      "orgao": "MUNICIPIO DE TABATINGA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Tabatinga",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-19T11:32:10.690319182",
-      "data_fim_vigencia": "2026-12-04T08:00",
-      "link": "https://pncp.gov.br/compras/71989685000199/2026/41",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
-      ]
-    },
-    {
-      "id": "45735552000186-1-000318_2026",
-      "numero_controle_pncp": "45735552000186-1-000318/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº PL-202483/2026",
-      "descricao": "Registro de preços para futura e eventual contratação de empresa especializada na prestação de serviços de manutenção preventiva e corretiva e limpeza, com fornecimento de peças, de 281 aparelhos de ar-condicionado e 7 cortinas de ar pertencentes às Secretarias do Município de Artur Nogueira/SP, conforme condições, quantidades e especificações estabelecidas no Termo de Referência (Anexo I).",
-      "orgao": "MUNICIPIO DE ARTUR NOGUEIRA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Artur Nogueira",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-19T11:04:09.194300437",
-      "data_fim_vigencia": "2026-12-07T09:00",
-      "link": "https://pncp.gov.br/compras/45735552000186/2026/318",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
-      ]
-    },
-    {
-      "id": "46200853000178-1-000083_2026",
-      "numero_controle_pncp": "46200853000178-1-000083/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 52/2026",
-      "descricao": "Aquisição de equipamentos de ar-condicionado para atendimento destinada as Creches, Escolas Municipais, Secretaria de Educação e unidades de esporte e cultura,  custeada através do Emenda Impositiva de Vereadores e recursos próprios e federais.",
-      "orgao": "MUNICIPIO DE MACATUBA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Macatuba",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-19T11:03:23.712046778",
-      "data_fim_vigencia": "2026-12-08T08:00",
-      "link": "https://pncp.gov.br/compras/46200853000178/2026/83",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -6662,39 +6663,9 @@
       "data_fim_vigencia": "2026-12-04T09:00",
       "link": "https://pncp.gov.br/compras/08996378000107/2026/139",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
-      ]
-    },
-    {
-      "id": "45176153000122-1-000215_2026",
-      "numero_controle_pncp": "45176153000122-1-000215/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 92/26/2026",
-      "descricao": "Aquisição e instalação de aparelhos de ar-condicionado e cortina de ar.",
-      "orgao": "UNIVERSIDADE DE TAUBATE",
-      "org_tipo": null,
-      "orgao_destaque": null,
-      "esfera": "Municipal",
-      "poder": "Executivo",
-      "municipio": "Taubaté",
-      "uf": "SP",
-      "regiao": "vale_do_paraiba",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-19T10:28:38.745425303",
-      "data_fim_vigencia": "2026-12-04T09:30",
-      "link": "https://pncp.gov.br/compras/45176153000122/2026/215",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -6722,39 +6693,9 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/45146271000198/2026/30",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
-      ]
-    },
-    {
-      "id": "58200015000183-1-000643_2026",
-      "numero_controle_pncp": "58200015000183-1-000643/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 16055/2026",
-      "descricao": "Aquisição de aparelhos de ar-condicionado, para atendimento da demanda da Coordenadoria de Fiscalização de Posturas (COFIS-POSTURAS), da Secretaria Municipal das Prefeituras Regionais -SEPREF.",
-      "orgao": "MUNICIPIO DE SANTOS",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Santos",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-19T10:06:17.449618605",
-      "data_fim_vigencia": "2026-12-02T10:00",
-      "link": "https://pncp.gov.br/compras/58200015000183/2026/643",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -6782,7 +6723,7 @@
       "data_fim_vigencia": "2026-12-07T08:29",
       "link": "https://pncp.gov.br/compras/45781184000102/2026/569",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6812,69 +6753,9 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/56089790000188/2026/361",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
-      ]
-    },
-    {
-      "id": "45780079000159-1-000328_2026",
-      "numero_controle_pncp": "45780079000159-1-000328/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 071/2026/2026",
-      "descricao": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA EM APARELHOS DE AR CONDICIONADO E CLIMATIZADORES EVAPORATIVOS, INCLUINDO MÃO DE OBRA, FERRAMENTAS, EQUIPAMENTOS, MATERIAIS, INSUMOS, TRANSPORTE, INSTALAÇÃO E DESINSTALAÇÃO, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DAS UNIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE JARINU/SP, POR UM PERÍODO DE 12 MESES, CONFORME QUANTIDADES, CARACTERÍSTICAS E CONDIÇÕES CONSTANTES NO ANEXO I DESTE EDITAL",
-      "orgao": "MUNICIPIO DE JARINU",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Jarinu",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-19T09:21:19.382027625",
-      "data_fim_vigencia": "2026-12-04T08:00",
-      "link": "https://pncp.gov.br/compras/45780079000159/2026/328",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
-      ]
-    },
-    {
-      "id": "46668596000101-1-000235_2026",
-      "numero_controle_pncp": "46668596000101-1-000235/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 56/2026",
-      "descricao": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE VEÍCULOS DESTINADOS À MELHORIA E RENOVAÇÃO DA FROTA DE TRANSPORTES DA SECRETARIA MUNICIPAL DE SAÚDE DE CRUZEIRO/SP, CONFORME CONDIÇÕES, QUANTIDADES E ESPECIFICAÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA (ANEXO I) E DEMAIS ANEXOS DESTE INSTRUMENTO CONVOCATÓRIO",
-      "orgao": "MUNICIPIO DE CRUZEIRO",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Cruzeiro",
-      "uf": "SP",
-      "regiao": "vale_do_paraiba",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-19T09:20:49.773008151",
-      "data_fim_vigencia": "2026-12-04T08:30",
-      "link": "https://pncp.gov.br/compras/46668596000101/2026/235",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -6902,7 +6783,7 @@
       "data_fim_vigencia": "2026-12-03T08:20",
       "link": "https://pncp.gov.br/compras/46634531000137/2026/385",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -6932,39 +6813,9 @@
       "data_fim_vigencia": "2026-12-07T08:00",
       "link": "https://pncp.gov.br/compras/46363933000144/2026/384",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
-      ]
-    },
-    {
-      "id": "46523080000160-1-000198_2026",
-      "numero_controle_pncp": "46523080000160-1-000198/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 061/2026/2026",
-      "descricao": "AQUISIÇÃO DE APARELHOS DE AR CONDICIONADO E CORTINA DE AR, INSTALAÇÃO DOS NOVOS EQUIPAMENTOS E DESINSTALAÇÃO DE EQUIPAMENTOS ANTIGOS, conforme especificações e demais exigências contidas nos anexos, que fazem parte integrante do edital.",
-      "orgao": "MUNICIPIO DE FRANCO DA ROCHA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Franco da Rocha",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-19T08:21:00.166965281",
-      "data_fim_vigencia": "2026-12-09T10:00",
-      "link": "https://pncp.gov.br/compras/46523080000160/2026/198",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -6992,7 +6843,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/63025530000104/2026/4714",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -7022,7 +6873,7 @@
       "data_fim_vigencia": "2026-12-03T09:00",
       "link": "https://pncp.gov.br/compras/48996318000109/2026/49",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -7052,7 +6903,7 @@
       "data_fim_vigencia": "2026-12-03T08:30",
       "link": "https://pncp.gov.br/compras/44544898000134/2026/13",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -7083,7 +6934,7 @@
       "data_fim_vigencia": "2026-12-15T10:00",
       "link": "https://pncp.gov.br/compras/05659015000180/2026/64",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -7113,7 +6964,7 @@
       "data_fim_vigencia": "2026-12-30T09:30",
       "link": "https://pncp.gov.br/compras/46523122000163/2026/336",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -7143,7 +6994,7 @@
       "data_fim_vigencia": "2026-12-07T09:00",
       "link": "https://pncp.gov.br/compras/46680500000112/2026/426",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado",
         "calhas",
@@ -7176,7 +7027,7 @@
       "data_fim_vigencia": "2026-12-02T08:40",
       "link": "https://pncp.gov.br/compras/44919611000103/2026/82",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:14+00:00",
+      "atualizado_em": "2026-11-28T17:53:33+00:00",
       "categorias": [
         "calhas"
       ]
@@ -7206,7 +7057,7 @@
       "data_fim_vigencia": "2026-12-04T08:00",
       "link": "https://pncp.gov.br/compras/44563583000134/2026/377",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -7214,8 +7065,8 @@
     {
       "id": "46231890000143-1-000675_2026",
       "numero_controle_pncp": "46231890000143-1-000675/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
+      "categoria": "pintura",
+      "categoria_label": "Pintura",
       "prioridade": false,
       "confianca": "baixa",
       "titulo": "Edital nº 08/2026",
@@ -7236,41 +7087,10 @@
       "data_fim_vigencia": "2026-12-09T08:30",
       "link": "https://pncp.gov.br/compras/46231890000143/2026/675",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
-        "ar_condicionado",
         "calhas",
         "pintura"
-      ]
-    },
-    {
-      "id": "46596235000199-1-000116_2026",
-      "numero_controle_pncp": "46596235000199-1-000116/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 043/2026",
-      "descricao": "AQUISIÇÃO DE 30 (TRINTA) APARELHOS DE \r\nAR-CONDICIONADO TIPO SPLIT, 18.000 BTUs, CICLO FRIO, TECNOLOGIA \r\nINVERTER, 220V, para atendimento à Secretaria Municipal de Educação e às \r\nunidades escolares da Rede Municipal de Ensino, nos termos deste Edital",
-      "orgao": "MUNICIPIO DE SEVERINIA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Severínia",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-18T16:11:01.055661639",
-      "data_fim_vigencia": "2026-12-03T08:00",
-      "link": "https://pncp.gov.br/compras/46596235000199/2026/116",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -7298,39 +7118,9 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/51301471000170/2026/14",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
-      ]
-    },
-    {
-      "id": "46732442000123-1-000131_2026",
-      "numero_controle_pncp": "46732442000123-1-000131/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 107/2026",
-      "descricao": "Aquisição, com entrega única, de 01 (um) “Trailer” Banheiro Duplo móvel, com rodagem dupla, novo,  construído em estrutura metálica e revestido com chapas metálicas com escada de acesso removível e corrimão, destinado à utilização em eventos, festividades, e demais atividades públicas, contendo 02 (duas) cabines sanitárias independentes, cada uma equipada com 01 (um) vaso sanitário, totalizando 02 (dois) vasos sanitários, para atender a Sec de Agricultura e Zeladoria da Pref de Descalvado, SP.",
-      "orgao": "MUNICIPIO DE DESCALVADO",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Descalvado",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-18T16:06:15.233965743",
-      "data_fim_vigencia": "2026-12-04T08:00",
-      "link": "https://pncp.gov.br/compras/46732442000123/2026/131",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -7358,7 +7148,7 @@
       "data_fim_vigencia": "2026-12-09T08:50",
       "link": "https://pncp.gov.br/compras/45190824000100/2026/247",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv"
@@ -7389,7 +7179,7 @@
       "data_fim_vigencia": "2026-11-30T09:00",
       "link": "https://pncp.gov.br/compras/46634119000117/2026/28",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -7419,39 +7209,9 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/46313714000150/2026/145",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
-      ]
-    },
-    {
-      "id": "46422408000152-1-000630_2026",
-      "numero_controle_pncp": "46422408000152-1-000630/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 112/2026",
-      "descricao": "Registro de Preços para aquisição sob demanda de peças, insumos e componentes de reposição originais e novos de primeiro uso para o parque de ar-condicionado do Município de Santa Bárbara d’Oeste.",
-      "orgao": "MUNICIPIO DE SANTA BARBARA D'OESTE",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Santa Bárbara d'Oeste",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-18T15:23:04.322817106",
-      "data_fim_vigencia": "2026-12-02T08:59",
-      "link": "https://pncp.gov.br/compras/46422408000152/2026/630",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -7479,7 +7239,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/46578530000112/2026/79",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -7509,7 +7269,7 @@
       "data_fim_vigencia": "2026-12-04T08:50",
       "link": "https://pncp.gov.br/compras/46363933000144/2026/381",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -7539,39 +7299,9 @@
       "data_fim_vigencia": "2026-12-03T08:30",
       "link": "https://pncp.gov.br/compras/07309266000160/2026/47",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
-      ]
-    },
-    {
-      "id": "45289329000152-1-000140_2026",
-      "numero_controle_pncp": "45289329000152-1-000140/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 40/2026",
-      "descricao": "Registro de preços para futuras aquisições, instalação de equipamentos de ar-condicionado \r\nnovos e sem uso, bem como a desinstalação dos aparelhos antigos. Os novos equipamentos deverão \r\nser entregues e instalados na sede do Serviço Autônomo de Água e Esgoto de Barretos/SP.",
-      "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO DE BARRETOS",
-      "org_tipo": "saneamento",
-      "orgao_destaque": "Saneamento/Autarquia",
-      "esfera": "Municipal",
-      "poder": "Executivo",
-      "municipio": "Barretos",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-18T14:21:34.035275627",
-      "data_fim_vigencia": "2026-12-07T08:00",
-      "link": "https://pncp.gov.br/compras/45289329000152/2026/140",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -7599,7 +7329,7 @@
       "data_fim_vigencia": "2026-12-03T23:59",
       "link": "https://pncp.gov.br/compras/45157104000142/2026/140",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:55+00:00",
+      "atualizado_em": "2026-11-28T17:53:31+00:00",
       "categorias": [
         "calhas"
       ]
@@ -7607,8 +7337,8 @@
     {
       "id": "46578530000112-1-000078_2026",
       "numero_controle_pncp": "46578530000112-1-000078/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
+      "categoria": "cftv",
+      "categoria_label": "Câmeras / CFTV",
       "prioridade": false,
       "confianca": "baixa",
       "titulo": "Edital nº 19/2026",
@@ -7629,40 +7359,9 @@
       "data_fim_vigencia": "2026-12-04T08:00",
       "link": "https://pncp.gov.br/compras/46578530000112/2026/78",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
-        "ar_condicionado",
         "cftv"
-      ]
-    },
-    {
-      "id": "57056673000180-1-000004_2026",
-      "numero_controle_pncp": "57056673000180-1-000004/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 02/2026",
-      "descricao": "AQUISIÇÃO DE 40 (QUARENTA) APARELHOS DE AR-CONDICIONADO INVERTER E 04 (QUATRO) CORTINA DE AR DESTINADOS ÀS SALAS, COPA, PLENÁRIO/AUDITÓRIO, PORTARIA E GABINETES DOS VEREADORES DA CÂMARA MUNICIPAL DA ESTÂNCIA TURÍSTICA DE TATUÍ/SP, TOTALIZANDO 44 (QUARENTA E QUATRO) APARELHOS.",
-      "orgao": "TATUI CAMARA MUNICIPAL",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Câmara Municipal",
-      "esfera": "Municipal",
-      "poder": "Legislativo",
-      "municipio": "Tatuí",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-18T14:09:43.182520",
-      "data_fim_vigencia": "2026-12-08T17:00",
-      "link": "https://pncp.gov.br/compras/57056673000180/2026/4",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -7690,7 +7389,7 @@
       "data_fim_vigencia": "2026-12-15T09:00",
       "link": "https://pncp.gov.br/compras/63025530000104/2026/4708",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -7720,7 +7419,7 @@
       "data_fim_vigencia": "2026-12-14T08:30",
       "link": "https://pncp.gov.br/compras/55293427000117/2026/259",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:55+00:00",
+      "atualizado_em": "2026-11-28T17:53:31+00:00",
       "categorias": [
         "calhas"
       ]
@@ -7750,7 +7449,7 @@
       "data_fim_vigencia": "2027-01-15T11:00",
       "link": "https://pncp.gov.br/compras/51174001000193/2026/374",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -7780,7 +7479,7 @@
       "data_fim_vigencia": "2026-12-04T07:59",
       "link": "https://pncp.gov.br/compras/46634093000107/2026/138",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -7810,7 +7509,7 @@
       "data_fim_vigencia": "2026-12-02T09:31",
       "link": "https://pncp.gov.br/compras/46477618000148/2026/49",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:55+00:00",
+      "atualizado_em": "2026-11-28T17:53:31+00:00",
       "categorias": [
         "calhas",
         "cftv"
@@ -7841,7 +7540,7 @@
       "data_fim_vigencia": "2026-12-07T09:00",
       "link": "https://pncp.gov.br/compras/48031918000124/2026/3455",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -7871,7 +7570,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/46374500000194/2026/9662",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -7901,7 +7600,7 @@
       "data_fim_vigencia": "2026-12-02T08:30",
       "link": "https://pncp.gov.br/compras/45751435000106/2026/435",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -7931,7 +7630,7 @@
       "data_fim_vigencia": "2026-12-03T13:29",
       "link": "https://pncp.gov.br/compras/45353307000104/2026/57",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -7961,7 +7660,7 @@
       "data_fim_vigencia": "2026-12-04T12:59",
       "link": "https://pncp.gov.br/compras/43307008000108/2026/43",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -7991,7 +7690,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/01626427000162/2026/17",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -8021,7 +7720,7 @@
       "data_fim_vigencia": "2026-12-04T09:00",
       "link": "https://pncp.gov.br/compras/01626427000162/2026/16",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -8051,39 +7750,9 @@
       "data_fim_vigencia": "2026-12-04T09:00",
       "link": "https://pncp.gov.br/compras/46446696000185/2026/399",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:26+00:00",
+      "atualizado_em": "2026-11-28T17:54:17+00:00",
       "categorias": [
         "cftv"
-      ]
-    },
-    {
-      "id": "46634507000106-1-000804_2026",
-      "numero_controle_pncp": "46634507000106-1-000804/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 61/2026",
-      "descricao": "Contratação de pessoa jurídica, com cota reservada/ampla e exclusividade para ME/EPP, para aquisição de equipamentos de ar condicionado destinados as unidades básicas de saúde e Hospital Municipal, conforme especificações técnicas, unidades de fornecimento e quantidades estimadas e demais condições estabelecidas no anexo I do edital, a cargo da Secretaria de Saúde.",
-      "orgao": "MUNICIPIO DE SALTO",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Salto",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-18T10:26:00.350036260",
-      "data_fim_vigencia": "2026-12-02T08:30",
-      "link": "https://pncp.gov.br/compras/46634507000106/2026/804",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -8111,7 +7780,7 @@
       "data_fim_vigencia": "2026-12-02T09:00",
       "link": "https://pncp.gov.br/compras/51500643000135/2026/1",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -8141,7 +7810,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/46599809000182/2026/408",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -8171,7 +7840,7 @@
       "data_fim_vigencia": "2026-11-30T08:00",
       "link": "https://pncp.gov.br/compras/00394460000141/2026/818",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -8201,39 +7870,9 @@
       "data_fim_vigencia": "2026-12-07T08:15",
       "link": "https://pncp.gov.br/compras/46634135000100/2026/65",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:55+00:00",
+      "atualizado_em": "2026-11-28T17:53:31+00:00",
       "categorias": [
         "calhas"
-      ]
-    },
-    {
-      "id": "46523171000104-1-000403_2026",
-      "numero_controle_pncp": "46523171000104-1-000403/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 133/2026",
-      "descricao": "AQUISIÇÃO DE 01 (UM) VEÍCULO AUTOMOTOR DE PASSEIO, ZERO QUILÔMETRO, PARA ATENDIMENTO DAS NECESSIDADES DA SECRETARIA ADJUNTA DA PESSOA COM DEFICIÊNCIA, COM RECURSOS ORIUNDOS DE EMENDA PARLAMENTAR MUNICIPAL.",
-      "orgao": "MUNICIPIO DE OSASCO",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Osasco",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-18T09:19:39.149367735",
-      "data_fim_vigencia": "2026-12-03T10:00",
-      "link": "https://pncp.gov.br/compras/46523171000104/2026/403",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -8261,7 +7900,7 @@
       "data_fim_vigencia": "2027-11-18T23:59",
       "link": "https://pncp.gov.br/compras/45301264000113/2026/358",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:26+00:00",
+      "atualizado_em": "2026-11-28T17:54:17+00:00",
       "categorias": [
         "cftv"
       ]
@@ -8291,7 +7930,7 @@
       "data_fim_vigencia": "2026-12-04T08:30",
       "link": "https://pncp.gov.br/compras/48468284000171/2026/144",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -8321,37 +7960,7 @@
       "data_fim_vigencia": "2026-12-03T14:00",
       "link": "https://pncp.gov.br/compras/46634283000124/2026/48",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
-      ]
-    },
-    {
-      "id": "45190824000100-1-000243_2026",
-      "numero_controle_pncp": "45190824000100-1-000243/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 040/2026",
-      "descricao": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE 05 (CINCO) VEÍCULOS AUTOMOTORES DE PASSEIO TIPO HATCH, ZERO-QUILÔMETRO, MOTORIZAÇÃO 1.0 FLEX, E 03 (TRÊS) VEÍCULOS TIPO VAN/MINIBUS, ZERO-QUILÔMETRO, COM CAPACIDADE PARA 15 PASSAGEIROS E 01 MOTORISTA, DESTINADOS À SECRETARIA MUNICIPAL DE SAÚDE DE JAMBEIRO/SP",
-      "orgao": "MUNICIPIO DE JAMBEIRO",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Jambeiro",
-      "uf": "SP",
-      "regiao": "vale_do_paraiba",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-18T07:46:02.299052423",
-      "data_fim_vigencia": "2026-11-30T08:50",
-      "link": "https://pncp.gov.br/compras/45190824000100/2026/243",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -8359,8 +7968,8 @@
     {
       "id": "45192275000102-1-000038_2026",
       "numero_controle_pncp": "45192275000102-1-000038/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
+      "categoria": "pintura",
+      "categoria_label": "Pintura",
       "prioridade": false,
       "confianca": "alta",
       "titulo": "Edital nº PE Nº 022/2026 - EDITAL Nº 039/2026/2026",
@@ -8381,40 +7990,9 @@
       "data_fim_vigencia": "2026-12-01T08:30",
       "link": "https://pncp.gov.br/compras/45192275000102/2026/38",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
-        "ar_condicionado",
         "pintura"
-      ]
-    },
-    {
-      "id": "46177531000155-1-000394_2026",
-      "numero_controle_pncp": "46177531000155-1-000394/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 91/2026",
-      "descricao": "AQUISIÇÃO DE VEÍCULOS ELETRIFICADOS",
-      "orgao": "MUNICIPIO DE PRAIA GRANDE",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Praia Grande",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-17T17:43:48.680936",
-      "data_fim_vigencia": "2026-12-01T09:30",
-      "link": "https://pncp.gov.br/compras/46177531000155/2026/394",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -8442,7 +8020,7 @@
       "data_fim_vigencia": "2026-12-03T08:30",
       "link": "https://pncp.gov.br/compras/46177523000109/2026/298",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -8472,39 +8050,9 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/46003380000119/2026/6",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
-      ]
-    },
-    {
-      "id": "46634531000137-1-000381_2026",
-      "numero_controle_pncp": "46634531000137-1-000381/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 44/2026-R/2026",
-      "descricao": "AQUISIÇÃO DE VEÍCULOS E MAQUINÁRIOS PARA MANUTENÇÃO DE ESTRADA VICINAIS/ VIAS/ RUAS DO MUNICÍPIO DE IBIÚNA",
-      "orgao": "MUNICIPIO DE IBIUNA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Ibiúna",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-17T16:59:51.368074909",
-      "data_fim_vigencia": "2026-12-01T08:15",
-      "link": "https://pncp.gov.br/compras/46634531000137/2026/381",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -8532,7 +8080,7 @@
       "data_fim_vigencia": "2026-12-03T09:00",
       "link": "https://pncp.gov.br/compras/46523056000121/2026/160",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -8562,7 +8110,7 @@
       "data_fim_vigencia": "2026-12-10T09:00",
       "link": "https://pncp.gov.br/compras/51619104000110/2026/157",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -8592,39 +8140,9 @@
       "data_fim_vigencia": "2026-12-03T10:00",
       "link": "https://pncp.gov.br/compras/51174001000193/2026/370",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
-      ]
-    },
-    {
-      "id": "49576416000141-1-000352_2026",
-      "numero_controle_pncp": "49576416000141-1-000352/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 133/2026",
-      "descricao": "Aquisição de 01 (um) veículo novo, zero quilômetro, tipo sedan, destinado ao atendimento das necessidades de deslocamento da Secretaria Municipal de Planejamento Urbano, Projetos e Habitação, visando proporcionar melhores condições para a realização de vistorias, fiscalizações, diligências, levantamentos técnicos, acompanhamento de projetos e fiscalização da execução de obras públicas",
-      "orgao": "MUNICIPIO DE PENAPOLIS",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Penápolis",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-17T15:44:48.745018926",
-      "data_fim_vigencia": "2026-12-03T09:00",
-      "link": "https://pncp.gov.br/compras/49576416000141/2026/352",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -8652,7 +8170,7 @@
       "data_fim_vigencia": "2026-12-02T08:30",
       "link": "https://pncp.gov.br/compras/46585964000140/2026/223",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -8682,7 +8200,7 @@
       "data_fim_vigencia": "2026-12-02T08:59",
       "link": "https://pncp.gov.br/compras/45331196000135/2026/180",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -8712,7 +8230,7 @@
       "data_fim_vigencia": "2026-12-03T08:30",
       "link": "https://pncp.gov.br/compras/44229813000123/2026/211",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -8742,129 +8260,9 @@
       "data_fim_vigencia": "2026-12-08T09:30",
       "link": "https://pncp.gov.br/compras/46392114000125/2026/1137",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
-      ]
-    },
-    {
-      "id": "53221701000117-1-000088_2026",
-      "numero_controle_pncp": "53221701000117-1-000088/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 50/2026",
-      "descricao": "Contratação de empresa especializada na prestação de serviços de hospedagem em estabelecimento hoteleiro, com fornecimento de diárias, incluindo café da manhã, conforme as necessidades da Administração Municipal.",
-      "orgao": "MUNICIPIO DE MONTE APRAZIVEL",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Monte Aprazível",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-17T14:22:43.014697645",
-      "data_fim_vigencia": "2026-12-04T08:59",
-      "link": "https://pncp.gov.br/compras/53221701000117/2026/88",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
-      ]
-    },
-    {
-      "id": "46523171000104-1-000401_2026",
-      "numero_controle_pncp": "46523171000104-1-000401/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 133/2026",
-      "descricao": "AQUISIÇÃO DE 01 (UM) VEÍCULO AUTOMOTOR DE PASSEIO, ZERO QUILÔMETRO, PARA ATENDIMENTO DAS NECESSIDADES DA SECRETARIA ADJUNTA DA PESSOA COM DEFICIÊNCIA, COM RECURSOS ORIUNDOS DE EMENDA PARLAMENTAR MUNICIPAL",
-      "orgao": "MUNICIPIO DE OSASCO",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Osasco",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-17T14:01:33.796365",
-      "data_fim_vigencia": "2026-12-03T10:00",
-      "link": "https://pncp.gov.br/compras/46523171000104/2026/401",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
-      ]
-    },
-    {
-      "id": "46374500000194-1-009629_2026",
-      "numero_controle_pncp": "46374500000194-1-009629/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 171/2026",
-      "descricao": "Aquisição de equipamento de ar condicionado",
-      "orgao": "SECRETARIA DE ESTADO DA SAUDE",
-      "org_tipo": null,
-      "orgao_destaque": null,
-      "esfera": "Estadual",
-      "poder": "Executivo",
-      "municipio": "São Paulo",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-17T14:01:22.315653",
-      "data_fim_vigencia": "2026-12-02T08:00",
-      "link": "https://pncp.gov.br/compras/46374500000194/2026/9629",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
-      ]
-    },
-    {
-      "id": "46137469000178-1-000065_2026",
-      "numero_controle_pncp": "46137469000178-1-000065/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 31/2026",
-      "descricao": "AQUISIÇÃO DE MATERIAL PERMANENTE PARA A UBS MARIA TEREZINHA BOGNAR CHECHETO",
-      "orgao": "MUNICIPIO DE CABRALIA PAULISTA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Cabrália Paulista",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-17T13:52:56.638635416",
-      "data_fim_vigencia": "2026-12-02T09:00",
-      "link": "https://pncp.gov.br/compras/46137469000178/2026/65",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -8892,7 +8290,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/46377800000127/2026/5020",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -8922,7 +8320,7 @@
       "data_fim_vigencia": "2026-12-04T08:30:30",
       "link": "https://pncp.gov.br/compras/45318581000142/2026/106",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -8952,7 +8350,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/47015532000166/2026/11",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -8982,7 +8380,7 @@
       "data_fim_vigencia": "2026-12-03T09:15",
       "link": "https://pncp.gov.br/compras/46634069000178/2026/255",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -9012,7 +8410,7 @@
       "data_fim_vigencia": "2026-12-09T08:00",
       "link": "https://pncp.gov.br/compras/46392072000122/2026/44",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9042,7 +8440,7 @@
       "data_fim_vigencia": "2026-12-01T09:00",
       "link": "https://pncp.gov.br/compras/46377800000127/2026/5016",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9072,7 +8470,7 @@
       "data_fim_vigencia": "2026-12-01T08:59",
       "link": "https://pncp.gov.br/compras/96291141000180/2026/7999",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9102,37 +8500,7 @@
       "data_fim_vigencia": "2026-12-01T08:20",
       "link": "https://pncp.gov.br/compras/46634531000137/2026/372",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
-      ]
-    },
-    {
-      "id": "45751435000106-1-000430_2026",
-      "numero_controle_pncp": "45751435000106-1-000430/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 193/2026",
-      "descricao": "AQUISIÇÃO DE APARELHOS DE AR CONDICIONADO 12.000 BTUs SEM INSTALAÇÃO",
-      "orgao": "MUNICIPIO DE PAULINIA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Paulínia",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-17T09:00:54.305217679",
-      "data_fim_vigencia": "2026-12-01T08:30",
-      "link": "https://pncp.gov.br/compras/45751435000106/2026/430",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -9162,39 +8530,9 @@
       "data_fim_vigencia": "2026-12-02T09:00",
       "link": "https://pncp.gov.br/compras/63025530000104/2026/4676",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
-      ]
-    },
-    {
-      "id": "46068425000133-1-002357_2026",
-      "numero_controle_pncp": "46068425000133-1-002357/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 2632/2026",
-      "descricao": "PE DGA 90475/2026 - Aquisição e instalação de aparelhos condicionadores de ar com remoção dos aparelhos antigos para o ambiente da IMUNOLOGIA do Hospital de Clínicas da UNICAMP.",
-      "orgao": "UNIVERSIDADE ESTADUAL DE CAMPINAS",
-      "org_tipo": null,
-      "orgao_destaque": null,
-      "esfera": "Estadual",
-      "poder": "Executivo",
-      "municipio": "Campinas",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-17T08:03:49.426964",
-      "data_fim_vigencia": "2026-12-03T09:00",
-      "link": "https://pncp.gov.br/compras/46068425000133/2026/2357",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -9222,7 +8560,7 @@
       "data_fim_vigencia": "2026-12-03T17:00",
       "link": "https://pncp.gov.br/compras/56889587000196/2026/13",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9252,7 +8590,7 @@
       "data_fim_vigencia": "2026-12-03T10:30",
       "link": "https://pncp.gov.br/compras/49269251000165/2026/54",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -9282,7 +8620,7 @@
       "data_fim_vigencia": "2026-11-30T08:15",
       "link": "https://pncp.gov.br/compras/46634531000137/2026/371",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -9313,7 +8651,7 @@
       "data_fim_vigencia": "2026-12-01T09:00",
       "link": "https://pncp.gov.br/compras/46634085000160/2026/168",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado",
         "cftv",
@@ -9345,72 +8683,12 @@
       "data_fim_vigencia": "2026-12-07T08:59",
       "link": "https://pncp.gov.br/compras/46523015000135/2026/480",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado",
         "calhas",
         "cftv",
         "pintura"
-      ]
-    },
-    {
-      "id": "46634135000100-1-000063_2026",
-      "numero_controle_pncp": "46634135000100-1-000063/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 54/2026",
-      "descricao": "Contratação de empresa especializada para prestação de serviços de transporte rodoviário de passageiros sob regime de fretamento eventual, mediante locação de 18 (dezoito) ônibus rodoviários com motorista, combustível e pedágios inclusos, equipados com ar-condicionado e sanitário, para o deslocamento de alunos, professores, monitores, servidores e acompanhantes da Rede Municipal de Ensino de Anhembi/SP em visita pedagógica ao Zoológico de São Paulo, nos dias 07, 08 e 09 de dezembro de 2026.",
-      "orgao": "MUNICIPIO DE ANHEMBI",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Anhembi",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-16T16:32:23.391100580",
-      "data_fim_vigencia": "2026-12-03T08:15",
-      "link": "https://pncp.gov.br/compras/46634135000100/2026/63",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
-      ]
-    },
-    {
-      "id": "46634358000177-1-000157_2026",
-      "numero_controle_pncp": "46634358000177-1-000157/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "baixa",
-      "titulo": "Edital nº 45/2026/2026",
-      "descricao": "Aquisição de materiais esportivos, livros literários, jogos e brinquedos pedagógicos.",
-      "orgao": "MUNICIPIO DE ITAPEVA",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Itapeva",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-16T16:25:14.685949606",
-      "data_fim_vigencia": "2026-11-30T09:00",
-      "link": "https://pncp.gov.br/compras/46634358000177/2026/157",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -9438,39 +8716,9 @@
       "data_fim_vigencia": "2026-12-01T08:59",
       "link": "https://pncp.gov.br/compras/45511847000179/2026/915",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
-      ]
-    },
-    {
-      "id": "45370707000128-1-000144_2026",
-      "numero_controle_pncp": "45370707000128-1-000144/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 089/2026",
-      "descricao": "FORMAÇÃO DE REGISTRO DE PREÇOS para contratação de EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS DE INSTALAÇÃO, DESINSTALAÇÃO E MANUTENÇÃO DE APARELHOS DE AR CONDICIONADO E CORTINAS DE AR, em atendimento a diversas secretarias municipais, de acordo com as especificações do Anexo I do Edital.",
-      "orgao": "MUNICIPIO DE PITANGUEIRAS",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Pitangueiras",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-11-16T15:33:06.503944424",
-      "data_fim_vigencia": "2026-12-03T08:59:59",
-      "link": "https://pncp.gov.br/compras/45370707000128/2026/144",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -9498,7 +8746,7 @@
       "data_fim_vigencia": "2026-12-01T08:59",
       "link": "https://pncp.gov.br/compras/46523197000144/2026/414",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9528,7 +8776,7 @@
       "data_fim_vigencia": "2026-11-30T08:00",
       "link": "https://pncp.gov.br/compras/52356268000245/2026/93",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9558,7 +8806,7 @@
       "data_fim_vigencia": "2026-12-07T09:59:59",
       "link": "https://pncp.gov.br/compras/68020916000147/2026/271",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -9588,7 +8836,7 @@
       "data_fim_vigencia": "2026-12-03T09:59:59",
       "link": "https://pncp.gov.br/compras/68020916000147/2026/269",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9618,7 +8866,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/47015532000166/2026/10",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9626,8 +8874,8 @@
     {
       "id": "46634531000137-1-000363_2026",
       "numero_controle_pncp": "46634531000137-1-000363/2026",
-      "categoria": "pintura",
-      "categoria_label": "Pintura",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
       "prioridade": false,
       "confianca": "baixa",
       "titulo": "Edital nº 55/2026",
@@ -9648,10 +8896,41 @@
       "data_fim_vigencia": "2026-11-30T08:20",
       "link": "https://pncp.gov.br/compras/46634531000137/2026/363",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
+        "ar_condicionado",
         "cftv",
         "pintura"
+      ]
+    },
+    {
+      "id": "00700114000144-1-000153_2026",
+      "numero_controle_pncp": "00700114000144-1-000153/2026",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
+      "prioridade": false,
+      "confianca": "baixa",
+      "titulo": "Edital nº 90/2026",
+      "descricao": "Constituição de Sistema de Registro de Preços visando à Aquisição de Material Elétrico para atender a demanda do Departamento de Manutenção do Comitê Paralímpico Brasileiro",
+      "orgao": "COMITE PARAOLIMPICO BRASILEIRO",
+      "org_tipo": null,
+      "orgao_destaque": null,
+      "esfera": "Não se aplica",
+      "poder": "Não se aplica",
+      "municipio": "São Paulo",
+      "uf": "SP",
+      "regiao": "outras_sp",
+      "modalidade": "Pregão - Eletrônico",
+      "tipo_documento": "Edital",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-16T11:26:31.644688",
+      "data_fim_vigencia": "2026-12-07T08:00",
+      "link": "https://pncp.gov.br/compras/00700114000144/2026/153",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
+      "categorias": [
+        "ar_condicionado"
       ]
     },
     {
@@ -9679,9 +8958,69 @@
       "data_fim_vigencia": "2026-12-01T09:15",
       "link": "https://pncp.gov.br/compras/45685872000179/2026/431",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
+      ]
+    },
+    {
+      "id": "44229805000187-1-000076_2026",
+      "numero_controle_pncp": "44229805000187-1-000076/2026",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
+      "prioridade": false,
+      "confianca": "baixa",
+      "titulo": "Edital nº 27/2026",
+      "descricao": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS PERMANENTES E MATERIAIS DE CONSUMO DESTINADOS AO SETOR DE ODONTOLOGIA DA PREFEITURA MUNICIPAL DE CÁSSIA DOS COQUEIROS, CONFORME ESPECIFICAÇÕES CONTIDAS NO ANEXO I – TERMO DE REFERÊNCIA QUE INTEGRA ESTE EDITAL.",
+      "orgao": "MUNICIPIO DE CASSIA DOS COQUEIROS",
+      "org_tipo": "prefeitura",
+      "orgao_destaque": "Prefeitura",
+      "esfera": "Municipal",
+      "poder": "Não se aplica",
+      "municipio": "Cássia dos Coqueiros",
+      "uf": "SP",
+      "regiao": "outras_sp",
+      "modalidade": "Pregão - Eletrônico",
+      "tipo_documento": "Edital",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-16T11:01:18.645382097",
+      "data_fim_vigencia": "2026-12-02T07:30",
+      "link": "https://pncp.gov.br/compras/44229805000187/2026/76",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
+      "categorias": [
+        "ar_condicionado"
+      ]
+    },
+    {
+      "id": "54393491000107-1-000118_2026",
+      "numero_controle_pncp": "54393491000107-1-000118/2026",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
+      "prioridade": false,
+      "confianca": "alta",
+      "titulo": "Edital nº 112/2026",
+      "descricao": "Aquisição de equipamentos de ar-condicionado (Lote 01) e a contratação de empresa especializada para a prestação de serviços de instalação e infraestrutura (Lote 02), incluindo laboratório e salas de servidores, contemplando o fornecimento dos equipamentos, desinstalação dos aparelhos existentes, instalação completa, materiais, insumos, acessórios, componentes elétricos, dispositivos de proteção, mão de obra especializada, testes, configuração e demais recursos necessários ao pleno funcionamento",
+      "orgao": "FUNDACAO MUNICIPAL DE ENSINO DE PIRACICABA",
+      "org_tipo": null,
+      "orgao_destaque": null,
+      "esfera": "Municipal",
+      "poder": "Executivo",
+      "municipio": "Piracicaba",
+      "uf": "SP",
+      "regiao": "outras_sp",
+      "modalidade": "Pregão - Eletrônico",
+      "tipo_documento": "Edital",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-16T10:34:10.913387305",
+      "data_fim_vigencia": "2026-11-30T09:00",
+      "link": "https://pncp.gov.br/compras/54393491000107/2026/118",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
+      "categorias": [
+        "ar_condicionado"
       ]
     },
     {
@@ -9709,7 +9048,7 @@
       "data_fim_vigencia": "2026-12-02T08:30",
       "link": "https://pncp.gov.br/compras/46596151000155/2026/1537",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -9739,7 +9078,7 @@
       "data_fim_vigencia": "2026-12-08T08:00",
       "link": "https://pncp.gov.br/compras/46643474000152/2026/107",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -9769,7 +9108,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/46599809000182/2026/406",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -9799,7 +9138,7 @@
       "data_fim_vigencia": "2026-12-04T08:59",
       "link": "https://pncp.gov.br/compras/44547305000193/2026/168",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9829,7 +9168,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/47563739000175/2026/358",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9859,7 +9198,7 @@
       "data_fim_vigencia": "2026-12-01T08:50",
       "link": "https://pncp.gov.br/compras/46634440000100/2026/304",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9867,10 +9206,10 @@
     {
       "id": "06302492000156-1-000064_2026",
       "numero_controle_pncp": "06302492000156-1-000064/2026",
-      "categoria": "pintura",
-      "categoria_label": "Pintura",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
       "prioridade": false,
-      "confianca": "baixa",
+      "confianca": "alta",
       "titulo": "Edital nº 201/2026",
       "descricao": "Contratação para o fornecimento integral e instalação completa de 4 (quatro) unidades novas e originais e do mesmo fabricante de aparelho de ar condicionado tipo self contained de condensador remoto a ar, de 7,5 TRs a 8,0 TRs cada um, para climatização do Plenário do Tribunal Regional Eleitoral do Estado de São Paulo (TRE/SP), incluído o fornecimento integral de peças e componentes novos e originais e os serviços para substituição integral dos aparelhos instalados no local com o devido descarte; contratação dos serviços de manutenção corretiva e preventiva a serem executados sem regime de dedicação exclusiva e plantão técnico presencial na véspera e no dia do pleito eleitoral, no 1º e 2º turnos (quando houver) e em eventos solenes.",
       "orgao": "TRIBUNAL REGIONAL ELEITORAL DE SAO PAULO",
@@ -9889,8 +9228,9 @@
       "data_fim_vigencia": "2026-12-01T13:00",
       "link": "https://pncp.gov.br/compras/06302492000156/2026/64",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
+        "ar_condicionado",
         "pintura"
       ]
     },
@@ -9919,7 +9259,7 @@
       "data_fim_vigencia": "2026-12-01T10:00",
       "link": "https://pncp.gov.br/compras/05499294000161/2026/74",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -9949,7 +9289,7 @@
       "data_fim_vigencia": "2026-11-30T09:00",
       "link": "https://pncp.gov.br/compras/46377800000127/2026/5009",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -9979,7 +9319,7 @@
       "data_fim_vigencia": "2026-12-01T09:00",
       "link": "https://pncp.gov.br/compras/48031918000124/2026/3393",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10009,7 +9349,7 @@
       "data_fim_vigencia": "2026-11-30T09:00",
       "link": "https://pncp.gov.br/compras/45359973000150/2026/245",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10039,7 +9379,7 @@
       "data_fim_vigencia": "2026-12-01T08:30",
       "link": "https://pncp.gov.br/compras/50544220000154/2026/96",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10069,7 +9409,7 @@
       "data_fim_vigencia": "2026-12-01T08:59",
       "link": "https://pncp.gov.br/compras/46599833000111/2026/217",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10099,7 +9439,7 @@
       "data_fim_vigencia": "2026-12-03T08:00",
       "link": "https://pncp.gov.br/compras/59851543000165/2026/169",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10129,7 +9469,7 @@
       "data_fim_vigencia": "2026-12-02T10:00",
       "link": "https://pncp.gov.br/compras/46523270000188/2026/556",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10159,7 +9499,7 @@
       "data_fim_vigencia": "2026-12-01T09:30",
       "link": "https://pncp.gov.br/compras/46392114000125/2026/1130",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10189,7 +9529,7 @@
       "data_fim_vigencia": "2026-11-30T15:30",
       "link": "https://pncp.gov.br/compras/49556863000139/2026/73",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:40+00:00",
+      "atualizado_em": "2026-11-28T17:53:13+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10219,7 +9559,7 @@
       "data_fim_vigencia": "2026-12-03T10:00",
       "link": "https://pncp.gov.br/compras/05535758000148/2026/24",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10249,7 +9589,7 @@
       "data_fim_vigencia": "2026-11-30T09:00",
       "link": "https://pncp.gov.br/compras/55356653000108/2026/301",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:14+00:00",
+      "atualizado_em": "2026-11-28T17:53:33+00:00",
       "categorias": [
         "calhas"
       ]
@@ -10279,7 +9619,7 @@
       "data_fim_vigencia": "2026-12-01T09:00",
       "link": "https://pncp.gov.br/compras/48031918000124/2026/3380",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10309,16 +9649,46 @@
       "data_fim_vigencia": "2026-12-01T08:00",
       "link": "https://pncp.gov.br/compras/46482832000192/2026/887",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
     },
     {
+      "id": "19153572000139-1-000032_2026",
+      "numero_controle_pncp": "19153572000139-1-000032/2026",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
+      "prioridade": false,
+      "confianca": "alta",
+      "titulo": "Edital nº 33/2026",
+      "descricao": "Contratação de empresa especializada para prestação de serviços de manutenção preventiva, assistência técnica corretiva, dos equipamentos do sistema de AR CONDICIONADO, incluindo mão-de-obra, todo o material, ferramentas e equipamentos, acrescido da desinstalação, realocação e reinstalação de 01 (um) aparelho de ar-concionado de 60.000 BTUs em evento único, com exceção dos valores referentes a peças de reposição, que serão pagos à Contratada por reembolso, conforme especificações no Termo de Ref",
+      "orgao": "PREFEITURA REGIONAL SAPOPEMBA",
+      "org_tipo": "prefeitura",
+      "orgao_destaque": "Prefeitura",
+      "esfera": "Municipal",
+      "poder": "Executivo",
+      "municipio": "São Paulo",
+      "uf": "SP",
+      "regiao": "outras_sp",
+      "modalidade": "Pregão - Eletrônico",
+      "tipo_documento": "Edital",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-13T12:25:40.162638",
+      "data_fim_vigencia": "2026-11-30T10:00",
+      "link": "https://pncp.gov.br/compras/19153572000139/2026/32",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
+      "categorias": [
+        "ar_condicionado"
+      ]
+    },
+    {
       "id": "45511847000179-1-000909_2026",
       "numero_controle_pncp": "45511847000179-1-000909/2026",
-      "categoria": "cftv",
-      "categoria_label": "Câmeras / CFTV",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
       "prioridade": false,
       "confianca": "baixa",
       "titulo": "Edital nº 93/2026",
@@ -10339,8 +9709,9 @@
       "data_fim_vigencia": "2026-12-07T08:30",
       "link": "https://pncp.gov.br/compras/45511847000179/2026/909",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
+        "ar_condicionado",
         "cftv"
       ]
     },
@@ -10369,7 +9740,7 @@
       "data_fim_vigencia": "2026-12-01T00:01",
       "link": "https://pncp.gov.br/compras/44430783000119/2026/1042",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10399,7 +9770,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/44518371000135/2026/212",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10429,7 +9800,7 @@
       "data_fim_vigencia": "2026-12-01T08:59",
       "link": "https://pncp.gov.br/compras/64037815000128/2026/388",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:55+00:00",
+      "atualizado_em": "2026-11-28T17:53:31+00:00",
       "categorias": [
         "calhas"
       ]
@@ -10459,7 +9830,7 @@
       "data_fim_vigencia": "2026-12-01T08:59",
       "link": "https://pncp.gov.br/compras/64037815000128/2026/387",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:55+00:00",
+      "atualizado_em": "2026-11-28T17:53:31+00:00",
       "categorias": [
         "calhas"
       ]
@@ -10489,7 +9860,7 @@
       "data_fim_vigencia": "2026-12-04T08:59",
       "link": "https://pncp.gov.br/compras/46523247000193/2026/154",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -10520,7 +9891,7 @@
       "data_fim_vigencia": "2026-12-01T08:30",
       "link": "https://pncp.gov.br/compras/46596151000155/2026/1536",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:55+00:00",
+      "atualizado_em": "2026-11-28T17:53:31+00:00",
       "categorias": [
         "calhas"
       ]
@@ -10550,7 +9921,7 @@
       "data_fim_vigencia": "2026-11-30T07:59",
       "link": "https://pncp.gov.br/compras/44568749000105/2026/56",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10580,10 +9951,40 @@
       "data_fim_vigencia": "2026-11-30T08:00",
       "link": "https://pncp.gov.br/compras/48031918000124/2026/3355",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "cftv",
         "pintura"
+      ]
+    },
+    {
+      "id": "48031918000124-1-003346_2026",
+      "numero_controle_pncp": "48031918000124-1-003346/2026",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
+      "prioridade": false,
+      "confianca": "alta",
+      "titulo": "Edital nº 250/2026",
+      "descricao": "Implantação e gerenciamento do Plano de Manutenção, Operação e Controle (PMOC), com manutenção preventiva e corretiva dos aparelhos de ar-condicionado",
+      "orgao": "UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO",
+      "org_tipo": null,
+      "orgao_destaque": null,
+      "esfera": "Estadual",
+      "poder": "Executivo",
+      "municipio": "Ilha Solteira",
+      "uf": "SP",
+      "regiao": "outras_sp",
+      "modalidade": "Pregão - Eletrônico",
+      "tipo_documento": "Edital",
+      "situacao": "Divulgada no PNCP",
+      "valor_global": null,
+      "data_publicacao": "2026-11-12T15:14:20.730413",
+      "data_fim_vigencia": "2026-11-30T08:00",
+      "link": "https://pncp.gov.br/compras/48031918000124/2026/3346",
+      "fonte": "PNCP",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
+      "categorias": [
+        "ar_condicionado"
       ]
     },
     {
@@ -10611,7 +10012,7 @@
       "data_fim_vigencia": "2026-12-02T08:00",
       "link": "https://pncp.gov.br/compras/63025530000104/2026/4610",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10641,7 +10042,7 @@
       "data_fim_vigencia": "2026-12-08T08:50",
       "link": "https://pncp.gov.br/compras/50122571000177/2026/378",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10671,7 +10072,7 @@
       "data_fim_vigencia": "2026-11-30T08:59",
       "link": "https://pncp.gov.br/compras/46523247000193/2026/150",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10701,7 +10102,7 @@
       "data_fim_vigencia": "2026-12-04T09:00",
       "link": "https://pncp.gov.br/compras/55356653000108/2026/296",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:40+00:00",
+      "atualizado_em": "2026-11-28T17:53:13+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10731,7 +10132,7 @@
       "data_fim_vigencia": "2026-11-30T08:00",
       "link": "https://pncp.gov.br/compras/10882594000165/2026/699",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10739,8 +10140,8 @@
     {
       "id": "00394452000103-1-024299_2026",
       "numero_controle_pncp": "00394452000103-1-024299/2026",
-      "categoria": "pintura",
-      "categoria_label": "Pintura",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
       "prioridade": false,
       "confianca": "baixa",
       "titulo": "Edital nº 22/2026",
@@ -10761,8 +10162,9 @@
       "data_fim_vigencia": "2026-11-30T09:00",
       "link": "https://pncp.gov.br/compras/00394452000103/2026/24299",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
+        "ar_condicionado",
         "pintura"
       ]
     },
@@ -10791,7 +10193,7 @@
       "data_fim_vigencia": "2026-11-30T08:00",
       "link": "https://pncp.gov.br/compras/67360537000133/2026/21",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10821,7 +10223,7 @@
       "data_fim_vigencia": "2026-12-01T13:45",
       "link": "https://pncp.gov.br/compras/45291234000173/2026/175",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10851,7 +10253,7 @@
       "data_fim_vigencia": "2026-12-16T09:00",
       "link": "https://pncp.gov.br/compras/45122942000180/2026/1226",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -10881,7 +10283,7 @@
       "data_fim_vigencia": "2026-12-08T08:00",
       "link": "https://pncp.gov.br/compras/46634168000150/2026/277",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10911,7 +10313,7 @@
       "data_fim_vigencia": "2026-12-09T09:30",
       "link": "https://pncp.gov.br/compras/45132495000140/2026/837",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -10941,7 +10343,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/49226780000181/2026/14",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -10971,7 +10373,7 @@
       "data_fim_vigencia": "2026-12-09T08:30",
       "link": "https://pncp.gov.br/compras/46200846000176/2026/11029",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -11001,7 +10403,7 @@
       "data_fim_vigencia": "2026-12-07T09:30",
       "link": "https://pncp.gov.br/compras/45176153000122/2026/208",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -11031,7 +10433,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/48031918000124/2026/3248",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -11061,7 +10463,7 @@
       "data_fim_vigencia": "2026-11-30T10:00",
       "link": "https://pncp.gov.br/compras/44837524000107/2026/67",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11091,7 +10493,7 @@
       "data_fim_vigencia": "2026-12-03T10:29",
       "link": "https://pncp.gov.br/compras/48664296000171/2026/52",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -11121,7 +10523,7 @@
       "data_fim_vigencia": "2026-12-07T08:00",
       "link": "https://pncp.gov.br/compras/45735461000140/2026/57",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -11152,7 +10554,7 @@
       "data_fim_vigencia": "2026-12-11T08:00",
       "link": "https://pncp.gov.br/compras/64924798000140/2026/26",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:14+00:00",
+      "atualizado_em": "2026-11-28T17:53:33+00:00",
       "categorias": [
         "calhas",
         "cftv"
@@ -11183,7 +10585,7 @@
       "data_fim_vigencia": "2026-11-30T08:30",
       "link": "https://pncp.gov.br/compras/44951515000142/2026/163",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11213,7 +10615,7 @@
       "data_fim_vigencia": "2026-12-01T10:30",
       "link": "https://pncp.gov.br/compras/61914891000186/2026/390",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11243,7 +10645,7 @@
       "data_fim_vigencia": "2026-12-08T08:29",
       "link": "https://pncp.gov.br/compras/46187506000152/2026/59",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11273,7 +10675,7 @@
       "data_fim_vigencia": "2026-12-04T08:00",
       "link": "https://pncp.gov.br/compras/45732377000173/2026/38",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "calhas",
         "pintura"
@@ -11304,7 +10706,7 @@
       "data_fim_vigencia": "2026-12-16T08:30",
       "link": "https://pncp.gov.br/compras/46634192000199/2026/122",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -11335,7 +10737,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/49576416000141/2026/332",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -11365,7 +10767,7 @@
       "data_fim_vigencia": "2026-11-30T08:00",
       "link": "https://pncp.gov.br/compras/46634168000150/2026/269",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11395,7 +10797,7 @@
       "data_fim_vigencia": "2026-12-24T00:00",
       "link": "https://pncp.gov.br/compras/50444108000141/2026/37",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11425,7 +10827,7 @@
       "data_fim_vigencia": "2026-12-28T08:59",
       "link": "https://pncp.gov.br/compras/46523015000135/2026/448",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "calhas",
         "cftv",
@@ -11457,7 +10859,7 @@
       "data_fim_vigencia": "2026-12-08T09:00",
       "link": "https://pncp.gov.br/compras/49226780000181/2027/1",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -11487,7 +10889,7 @@
       "data_fim_vigencia": "2026-12-01T08:00",
       "link": "https://pncp.gov.br/compras/43828151000145/2026/103",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11517,7 +10919,7 @@
       "data_fim_vigencia": "2027-10-26T17:00",
       "link": "https://pncp.gov.br/compras/46523296000126/2026/221",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -11547,7 +10949,7 @@
       "data_fim_vigencia": "2026-12-04T08:59",
       "link": "https://pncp.gov.br/compras/67652750000119/2026/77",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -11577,7 +10979,7 @@
       "data_fim_vigencia": "2026-12-15T09:00",
       "link": "https://pncp.gov.br/compras/63025530000104/2026/4281",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -11608,7 +11010,7 @@
       "data_fim_vigencia": "2026-12-03T07:00",
       "link": "https://pncp.gov.br/compras/46251021000180/2026/443",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -11638,7 +11040,7 @@
       "data_fim_vigencia": "2026-12-03T10:00",
       "link": "https://pncp.gov.br/compras/63025530000104/2026/4108",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -11668,7 +11070,7 @@
       "data_fim_vigencia": "2026-12-03T10:00",
       "link": "https://pncp.gov.br/compras/49425994000187/2026/81",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11698,7 +11100,7 @@
       "data_fim_vigencia": "2026-12-09T08:59",
       "link": "https://pncp.gov.br/compras/64037963000142/2025/57",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -11729,7 +11131,7 @@
       "data_fim_vigencia": "2027-10-08T09:00",
       "link": "https://pncp.gov.br/compras/46596151000155/2026/1468",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -11759,39 +11161,9 @@
       "data_fim_vigencia": "2026-12-29T23:59:59",
       "link": "https://pncp.gov.br/compras/46476131000140/2026/443",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
-      ]
-    },
-    {
-      "id": "45370707000128-1-000132_2026",
-      "numero_controle_pncp": "45370707000128-1-000132/2026",
-      "categoria": "ar_condicionado",
-      "categoria_label": "Ar condicionado",
-      "prioridade": false,
-      "confianca": "alta",
-      "titulo": "Edital nº 86/2026",
-      "descricao": "FORMAÇÃO DE REGISTRO DE PREÇOS para AQUISIÇÃO DE APARELHOS DE AR CONDICIONADO, em atendimento a diversas secretarias municipais, de acordo com as especificações do Anexo I do Edital.",
-      "orgao": "MUNICIPIO DE PITANGUEIRAS",
-      "org_tipo": "prefeitura",
-      "orgao_destaque": "Prefeitura",
-      "esfera": "Municipal",
-      "poder": "Não se aplica",
-      "municipio": "Pitangueiras",
-      "uf": "SP",
-      "regiao": "outras_sp",
-      "modalidade": "Pregão - Eletrônico",
-      "tipo_documento": "Edital",
-      "situacao": "Divulgada no PNCP",
-      "valor_global": null,
-      "data_publicacao": "2026-10-06T08:34:16.067740",
-      "data_fim_vigencia": "2026-12-02T08:59:59",
-      "link": "https://pncp.gov.br/compras/45370707000128/2026/132",
-      "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
-      "categorias": [
-        "ar_condicionado"
       ]
     },
     {
@@ -11819,7 +11191,7 @@
       "data_fim_vigencia": "2027-09-01T16:00",
       "link": "https://pncp.gov.br/compras/44723740000121/2026/90",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11849,7 +11221,7 @@
       "data_fim_vigencia": "2027-01-06T08:59:59",
       "link": "https://pncp.gov.br/compras/46680500000112/2026/348",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11879,7 +11251,7 @@
       "data_fim_vigencia": "2026-12-01T08:29:50",
       "link": "https://pncp.gov.br/compras/14986862000140/2026/179",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11909,7 +11281,7 @@
       "data_fim_vigencia": "2026-12-01T08:30",
       "link": "https://pncp.gov.br/compras/14986862000140/2026/177",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -11939,7 +11311,7 @@
       "data_fim_vigencia": "2026-12-09T08:30",
       "link": "https://pncp.gov.br/compras/45774064000188/2026/278",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado",
         "pintura"
@@ -11970,7 +11342,7 @@
       "data_fim_vigencia": "2026-12-21T08:59",
       "link": "https://pncp.gov.br/compras/46523015000135/2026/399",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -12001,7 +11373,7 @@
       "data_fim_vigencia": "2026-11-30T10:00",
       "link": "https://pncp.gov.br/compras/00394452000103/2026/19941",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:29+00:00",
+      "atualizado_em": "2026-11-28T17:53:41+00:00",
       "categorias": [
         "cftv"
       ]
@@ -12031,7 +11403,7 @@
       "data_fim_vigencia": "2026-12-01T10:00",
       "link": "https://pncp.gov.br/compras/46853800000156/2026/31",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:07+00:00",
+      "atualizado_em": "2026-11-28T17:54:15+00:00",
       "categorias": [
         "cftv"
       ]
@@ -12061,7 +11433,7 @@
       "data_fim_vigencia": "2026-12-09T09:00",
       "link": "https://pncp.gov.br/compras/46634044000174/2026/206",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -12091,7 +11463,7 @@
       "data_fim_vigencia": "2026-12-10T08:00",
       "link": "https://pncp.gov.br/compras/00394452000103/2026/18837",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12121,7 +11493,7 @@
       "data_fim_vigencia": "2026-12-04T09:30",
       "link": "https://pncp.gov.br/compras/44959021000104/2026/309",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -12129,8 +11501,8 @@
     {
       "id": "44441475000199-1-000038_2026",
       "numero_controle_pncp": "44441475000199-1-000038/2026",
-      "categoria": "pintura",
-      "categoria_label": "Pintura",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
       "prioridade": false,
       "confianca": "baixa",
       "titulo": "Edital de Chamamento Público nº 10/2026",
@@ -12151,8 +11523,9 @@
       "data_fim_vigencia": "2027-08-06T23:59",
       "link": "https://pncp.gov.br/compras/44441475000199/2026/38",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
+        "ar_condicionado",
         "pintura"
       ]
     },
@@ -12181,7 +11554,7 @@
       "data_fim_vigencia": "2027-07-30T17:00",
       "link": "https://pncp.gov.br/compras/46179941000135/2026/308",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12211,7 +11584,7 @@
       "data_fim_vigencia": "2026-12-31T13:00",
       "link": "https://pncp.gov.br/compras/46371654000122/2026/64",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12241,7 +11614,7 @@
       "data_fim_vigencia": "2027-06-26T23:59:14",
       "link": "https://pncp.gov.br/compras/45318466000178/2026/179",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -12271,7 +11644,7 @@
       "data_fim_vigencia": "2027-06-16T09:00",
       "link": "https://pncp.gov.br/compras/46596151000155/2026/921",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12301,7 +11674,7 @@
       "data_fim_vigencia": "2027-06-16T08:00",
       "link": "https://pncp.gov.br/compras/46179941000135/2026/222",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:40+00:00",
+      "atualizado_em": "2026-11-28T17:53:13+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12331,7 +11704,7 @@
       "data_fim_vigencia": "2031-06-03T23:59",
       "link": "https://pncp.gov.br/compras/46482832000192/2026/274",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12361,7 +11734,7 @@
       "data_fim_vigencia": "2027-05-24T10:00",
       "link": "https://pncp.gov.br/compras/46137444000174/2026/512",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12391,7 +11764,7 @@
       "data_fim_vigencia": "2027-05-13T23:59:59",
       "link": "https://pncp.gov.br/compras/55356653000108/2026/103",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -12422,7 +11795,7 @@
       "data_fim_vigencia": "2036-05-13T08:00",
       "link": "https://pncp.gov.br/compras/44543981000199/2026/98",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "calhas",
         "pintura"
@@ -12453,7 +11826,7 @@
       "data_fim_vigencia": "2027-03-29T10:00",
       "link": "https://pncp.gov.br/compras/53300356000107/2026/71",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:15:27+00:00",
+      "atualizado_em": "2026-11-28T17:52:19+00:00",
       "categorias": [
         "ar_condicionado"
       ]
@@ -12483,7 +11856,7 @@
       "data_fim_vigencia": "2027-04-27T18:00",
       "link": "https://pncp.gov.br/compras/44951515000142/2026/66",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12491,8 +11864,8 @@
     {
       "id": "46680518000114-1-000073_2026",
       "numero_controle_pncp": "46680518000114-1-000073/2026",
-      "categoria": "pintura",
-      "categoria_label": "Pintura",
+      "categoria": "ar_condicionado",
+      "categoria_label": "Ar condicionado",
       "prioridade": false,
       "confianca": "baixa",
       "titulo": "Edital nº 17/2026",
@@ -12513,8 +11886,9 @@
       "data_fim_vigencia": "2060-05-05T08:59",
       "link": "https://pncp.gov.br/compras/46680518000114/2026/73",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:52:47+00:00",
       "categorias": [
+        "ar_condicionado",
         "cftv",
         "pintura"
       ]
@@ -12544,7 +11918,7 @@
       "data_fim_vigencia": "2028-03-24T23:59",
       "link": "https://pncp.gov.br/compras/46482865000132/2026/67",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12574,7 +11948,7 @@
       "data_fim_vigencia": "2026-12-31T17:00",
       "link": "https://pncp.gov.br/compras/01611213000112/2026/20",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:38+00:00",
+      "atualizado_em": "2026-11-28T17:53:06+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12604,7 +11978,7 @@
       "data_fim_vigencia": "2027-03-20T08:00",
       "link": "https://pncp.gov.br/compras/46410866000171/2026/340",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12634,7 +12008,7 @@
       "data_fim_vigencia": "2028-01-06T00:00",
       "link": "https://pncp.gov.br/compras/46523080000160/2026/17",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12664,7 +12038,7 @@
       "data_fim_vigencia": "2027-02-23T17:00",
       "link": "https://pncp.gov.br/compras/46179941000135/2026/32",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:14+00:00",
+      "atualizado_em": "2026-11-28T17:53:33+00:00",
       "categorias": [
         "calhas"
       ]
@@ -12694,7 +12068,7 @@
       "data_fim_vigencia": "2027-01-06T08:15",
       "link": "https://pncp.gov.br/compras/07309266000160/2025/44",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:17:39+00:00",
+      "atualizado_em": "2026-11-28T17:53:50+00:00",
       "categorias": [
         "cftv"
       ]
@@ -12724,7 +12098,7 @@
       "data_fim_vigencia": "2031-01-23T08:00",
       "link": "https://pncp.gov.br/compras/70946009000175/2025/646",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "cftv",
         "pintura"
@@ -12755,7 +12129,7 @@
       "data_fim_vigencia": "2027-01-16T08:30",
       "link": "https://pncp.gov.br/compras/46596151000155/2026/13",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12785,7 +12159,7 @@
       "data_fim_vigencia": "2030-12-19T09:00",
       "link": "https://pncp.gov.br/compras/46523023000181/2025/206",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:18:26+00:00",
+      "atualizado_em": "2026-11-28T17:54:17+00:00",
       "categorias": [
         "cftv"
       ]
@@ -12815,7 +12189,7 @@
       "data_fim_vigencia": "2030-11-18T12:00",
       "link": "https://pncp.gov.br/compras/44733608000109/2025/819",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12845,7 +12219,7 @@
       "data_fim_vigencia": "2030-10-22T17:00",
       "link": "https://pncp.gov.br/compras/14009006000134/2025/60",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12875,7 +12249,7 @@
       "data_fim_vigencia": "9999-12-31T23:59",
       "link": "https://pncp.gov.br/compras/46634234000191/2025/58",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
@@ -12905,7 +12279,7 @@
       "data_fim_vigencia": "2030-06-23T12:00",
       "link": "https://pncp.gov.br/compras/44733608000109/2025/533",
       "fonte": "PNCP",
-      "atualizado_em": "2026-11-27T19:16:54+00:00",
+      "atualizado_em": "2026-11-28T17:53:25+00:00",
       "categorias": [
         "pintura"
       ]
